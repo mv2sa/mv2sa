@@ -8,9 +8,9 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 
 **See what your agents are doing. Decide what model they try next.**
 
-### 🔎 [Agent Task Timeline](https://github.com/mv2sa/openchamber-agent-task-timeline) — Who ran what, and when?
+### 🔎 [Agent Task Timeline](https://github.com/mv2sa/openchamber-agent-task-timeline) — OpenChamber extension
 
-See agent names right in OpenChamber’s chat, then open the timeline to see when each task started and how it finished.
+**Who ran what, and when?** See agent names right in OpenChamber’s chat, then open the timeline to see when each task started and how it finished.
 
 <details>
 <summary>Watch the desktop and mobile demos</summary>
@@ -25,9 +25,9 @@ See agent names right in OpenChamber’s chat, then open the timeline to see whe
 
 </details>
 
-### 🔀 [OMOS Queues](https://github.com/mv2sa/omos-queues) — Give your agents a Plan B
+### 🔀 [OMOS Queues](https://github.com/mv2sa/omos-queues) — OpenChamber extension
 
-Choose which models OpenChamber tries next, reorder the fallback queue, and preview exactly what will change before you save. [See the queue editor](https://github.com/mv2sa/omos-queues/blob/main/docs/SCREENSHOTS.md)
+**Give your agents a Plan B.** Choose which models OpenChamber tries next, reorder the fallback queue, and preview exactly what will change before you save. [See the queue editor](https://github.com/mv2sa/omos-queues/blob/main/docs/SCREENSHOTS.md)
 
 <details>
 <summary>Watch the model picker and diff preview</summary>
