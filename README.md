@@ -10,15 +10,65 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 
 ### 🔎 [Agent Task Timeline](https://github.com/mv2sa/openchamber-agent-task-timeline) — Who ran what, and when?
 
-See agent names right in OpenChamber’s chat, then open the timeline to see when each task started and how it finished. [▶ Watch the desktop demo](https://github.com/mv2sa/openchamber-agent-task-timeline/blob/main/docs/demos/desktop.gif)
+See agent names right in OpenChamber’s chat, then open the timeline to see when each task started and how it finished.
+
+<details>
+<summary>Watch the desktop and mobile demos</summary>
+
+**Desktop**
+
+![OpenChamber on desktop showing agent names in chat and start times and status in Work Status](https://raw.githubusercontent.com/mv2sa/openchamber-agent-task-timeline/main/docs/demos/desktop.gif)
+
+**Mobile**
+
+![OpenChamber on mobile showing agent invocations in the workspace drawer](https://raw.githubusercontent.com/mv2sa/openchamber-agent-task-timeline/main/docs/demos/mobile.gif)
+
+</details>
 
 ### 🔀 [OMOS Queues](https://github.com/mv2sa/omos-queues) — Give your agents a Plan B
 
 Choose which models OpenChamber tries next, reorder the fallback queue, and preview exactly what will change before you save. [See the queue editor](https://github.com/mv2sa/omos-queues/blob/main/docs/SCREENSHOTS.md)
 
+<details>
+<summary>Watch the model picker and diff preview</summary>
+
+**Find a model**
+
+![The model picker filters results and stages the selected model in the fallback queue](https://raw.githubusercontent.com/mv2sa/omos-queues/main/docs/screenshots/find-a-model.gif)
+
+**Copy a queue and review the diff**
+
+![A queue is copied and pasted, then the diff is previewed before returning to the editor](https://raw.githubusercontent.com/mv2sa/omos-queues/main/docs/screenshots/copy-and-review.gif)
+
+</details>
+
 ### 🌱 Gaia Terrarium Tracker · *Pre-release*
 
-I’m building a tool for tracking terrariums and preparing it for a public, open-source release.
+**A local dashboard and care log for one terrarium or many.** Start with manual records, or connect cameras and sensors if your setup has them. I’m preparing a public, open-source release.
+
+- **Follow enclosure conditions.** Track temperature and humidity across probes, compare readings with saved target ranges, and see where readings are missing.
+- **See what changed.** Browse camera frames, notes, and uploads on a timeline, check a live camera view, or build a timelapse from saved images.
+- **Keep a resident log.** Record care notes, weights, and lengths for each animal.
+- **Share a report.** Choose what to include and export a Markdown report from recorded data. Report generation doesn’t require an AI account or key.
+
+<details>
+<summary>Preview Gaia: overview, trends, and reports</summary>
+
+*Screenshots from the app’s synthetic demo enclosure.*
+
+**Overview** — See the latest sensor readings and camera frame side by side.
+
+![Gaia overview for the sample Arcadia enclosure, showing a probe reading and an illustrated camera frame](assets/gaia/overview.webp)
+
+**Trends** — Compare probe histories and target ranges.
+
+![Gaia trends showing temperature, humidity, and differences between probes over time](assets/gaia/trends.webp)
+
+**Reports** — Choose a date range and sections, then download the result as Markdown.
+
+![Gaia reports showing timeframe and section controls, a generated summary, and the Markdown download button](assets/gaia/reports.webp)
+
+</details>
 
 ### 🍴 My forks
 
