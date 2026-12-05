@@ -50,7 +50,7 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 - **See what changed.** Browse camera frames, notes, and uploads on a timeline, or check a live camera view.
 - **Build a timelapse.** Turn saved camera photos from a date range into a downloadable video. Daily Best picks the clearest usable daylight frame from each day, and All Photos lets you filter out blurry, dark, or foggy frames.
 - **Keep a resident log.** Record care notes, weights, and lengths for each animal.
-- **Share a report.** Choose what to include and export a Markdown report from recorded data. Report generation doesn’t require an AI account or key.
+- **Share a report.** Choose what to include and export a Markdown report from recorded data.
 
 <details>
 <summary>Preview Gaia: overview, trends, and reports</summary>
