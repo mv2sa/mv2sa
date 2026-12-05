@@ -47,7 +47,8 @@ Choose which models OpenChamber tries next, reorder the fallback queue, and prev
 **A local dashboard and care log for one terrarium or many.** Start with manual records, or connect cameras and sensors if your setup has them. I’m preparing a public, open-source release.
 
 - **Follow enclosure conditions.** Track temperature and humidity across probes, compare readings with saved target ranges, and see where readings are missing.
-- **See what changed.** Browse camera frames, notes, and uploads on a timeline, check a live camera view, or build a timelapse from saved images.
+- **See what changed.** Browse camera frames, notes, and uploads on a timeline, or check a live camera view.
+- **Build a timelapse.** Turn saved camera photos from a date range into a downloadable video. Daily Best picks the clearest usable daylight frame from each day, and All Photos lets you filter out blurry, dark, or foggy frames.
 - **Keep a resident log.** Record care notes, weights, and lengths for each animal.
 - **Share a report.** Choose what to include and export a Markdown report from recorded data. Report generation doesn’t require an AI account or key.
 
