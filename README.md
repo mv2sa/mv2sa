@@ -10,18 +10,20 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 
 ### 🔎 [Agent Task Timeline](https://github.com/mv2sa/openchamber-agent-task-timeline) — OpenChamber extension
 
-**Who ran what, and when?** See agent names right in OpenChamber’s chat, then open the timeline to see when each task started and how it finished.
+**Who ran what, and when?** See agent names in chat and automatically load earlier calls in Work Status. Matching numbered labels point to the same child chat. Use **Refresh** to check for updates.
 
 <details>
-<summary>Watch the desktop and mobile demos</summary>
+<summary>Watch automatic history loading, numbered agents, and Refresh on desktop and mobile</summary>
+
+*Agent Task Timeline 0.2.1 in stock OpenChamber, with synthetic chat data and a browser-emulated phone. Loading pauses are slowed for readability.*
 
 **Desktop**
 
-![OpenChamber on desktop showing agent names in chat and start times and status in Work Status](https://raw.githubusercontent.com/mv2sa/openchamber-agent-task-timeline/main/docs/demos/desktop.gif)
+![Agent Task Timeline on desktop automatically loads earlier calls, numbers reused review chats, reveals a precise timestamp, and refreshes the results](https://raw.githubusercontent.com/mv2sa/openchamber-agent-task-timeline/d28295f918efcef35f5d8c61ef8d95c37d3cb594/docs/demos/desktop.gif)
 
 **Mobile**
 
-![OpenChamber on mobile showing agent invocations in the workspace drawer](https://raw.githubusercontent.com/mv2sa/openchamber-agent-task-timeline/main/docs/demos/mobile.gif)
+<img src="https://raw.githubusercontent.com/mv2sa/openchamber-agent-task-timeline/d28295f918efcef35f5d8c61ef8d95c37d3cb594/docs/demos/mobile.gif" alt="Agent Task Timeline on mobile auto-loads older calls, distinguishes reused child chats, refreshes the timeline, and opens a child conversation" width="390">
 
 </details>
 
