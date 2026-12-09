@@ -73,13 +73,6 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 
 </details>
 
-### 🍴 My forks
-
-- [OpenChamber](https://github.com/mv2sa/openchamber) — A desktop and web interface for OpenCode.
-- [OpenCode](https://github.com/mv2sa/opencode) — An open-source coding agent.
-- [oh-my-opencode-slim](https://github.com/mv2sa/oh-my-opencode-slim) — Multi-agent orchestration and model routing for OpenCode.
-- [Dagu](https://github.com/mv2sa/dagu) — A self-hosted orchestrator for scripts and jobs defined in YAML.
-
 ## 🤝 Recent upstream contributions
 
 **June 9–December 9, 2026:** I opened **37 pull requests**, of which **29 merged**, and filed **22 issues** across these four projects.
