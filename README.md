@@ -1,12 +1,41 @@
 # Hi, I’m Marcos Sant’Anna 👋
 
-I’m a software engineering manager at LinkedIn with over a decade of experience in web development. In open source, I build tools that make AI coding agents easier to run, monitor, and configure.
+I’m a software engineering manager at LinkedIn with over a decade of experience in web development. In open source, I build web apps and tools that make AI coding agents easier to run, monitor, and configure.
 
 [Find me on LinkedIn](https://www.linkedin.com/in/marcosvsantanna/)
 
 ## 🛠️ What I’m building
 
-**See what your agents are doing. Decide what model they try next.**
+**Terrarium monitoring and care tracking, plus OpenChamber extensions to see what your agents are doing and decide what model they try next.**
+
+### 🌱 [Gaia Terrarium Tracker](https://github.com/mv2sa/gaia-terrarium-tracker) — Self-hosted web app
+
+**A local dashboard and care log for one terrarium or many.** Start with manual records, or connect cameras and sensors if your setup has them. Open source under GPL-3.0, with Docker Compose and native Linux installs.
+
+- **Follow enclosure conditions.** Track temperature and humidity across probes, compare readings with saved target ranges, and see where readings are missing.
+- **See what changed.** Browse camera frames, notes, and uploads on a timeline, or check a live camera view.
+- **Build a timelapse.** Turn saved camera photos from a date range into a downloadable video. Daily Best picks the clearest usable daylight frame from each day, and All Photos lets you filter out blurry, dark, or foggy frames.
+- **Keep a resident log.** Record care notes, weights, and lengths for each animal.
+- **Share a report.** Choose what to include and export a Markdown report from recorded data.
+
+<details>
+<summary>Preview Gaia: overview, trends, and reports</summary>
+
+*Screenshots from the app’s synthetic demo enclosure.*
+
+**Overview** — See the latest sensor readings and camera frame side by side.
+
+![Gaia overview for the sample Arcadia enclosure, showing a probe reading and an illustrated camera frame](assets/gaia/overview.webp)
+
+**Trends** — Compare probe histories and target ranges.
+
+![Gaia trends showing temperature, humidity, and differences between probes over time](assets/gaia/trends.webp)
+
+**Reports** — Choose a date range and sections, then download the result as Markdown.
+
+![Gaia reports showing timeframe and section controls, a generated summary, and the Markdown download button](assets/gaia/reports.webp)
+
+</details>
 
 ### 🔎 [Agent Task Timeline](https://github.com/mv2sa/openchamber-agent-task-timeline) — OpenChamber extension
 
@@ -44,35 +73,6 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 
 </details>
 
-### 🌱 Gaia Terrarium Tracker · *Pre-release*
-
-**A local dashboard and care log for one terrarium or many.** Start with manual records, or connect cameras and sensors if your setup has them. I’m preparing a public, open-source release.
-
-- **Follow enclosure conditions.** Track temperature and humidity across probes, compare readings with saved target ranges, and see where readings are missing.
-- **See what changed.** Browse camera frames, notes, and uploads on a timeline, or check a live camera view.
-- **Build a timelapse.** Turn saved camera photos from a date range into a downloadable video. Daily Best picks the clearest usable daylight frame from each day, and All Photos lets you filter out blurry, dark, or foggy frames.
-- **Keep a resident log.** Record care notes, weights, and lengths for each animal.
-- **Share a report.** Choose what to include and export a Markdown report from recorded data.
-
-<details>
-<summary>Preview Gaia: overview, trends, and reports</summary>
-
-*Screenshots from the app’s synthetic demo enclosure.*
-
-**Overview** — See the latest sensor readings and camera frame side by side.
-
-![Gaia overview for the sample Arcadia enclosure, showing a probe reading and an illustrated camera frame](assets/gaia/overview.webp)
-
-**Trends** — Compare probe histories and target ranges.
-
-![Gaia trends showing temperature, humidity, and differences between probes over time](assets/gaia/trends.webp)
-
-**Reports** — Choose a date range and sections, then download the result as Markdown.
-
-![Gaia reports showing timeframe and section controls, a generated summary, and the Markdown download button](assets/gaia/reports.webp)
-
-</details>
-
 ### 🍴 My forks
 
 - [OpenChamber](https://github.com/mv2sa/openchamber) — A desktop and web interface for OpenCode.
@@ -82,11 +82,11 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 
 ## 🤝 Recent upstream contributions
 
-**June 4–December 4, 2026:** I opened **34 pull requests**, of which **24 merged**, and filed **20 issues** across these four projects.
+**June 9–December 9, 2026:** I opened **37 pull requests**, of which **29 merged**, and filed **22 issues** across these four projects.
 
-- **[OpenChamber](https://github.com/openchamber/openchamber) · 20 PRs, 13 merged, 13 issues.** Fixed mobile chat layouts and worktree navigation, and made it possible for [extensions to link to a specific chat message](https://github.com/openchamber/openchamber/pull/7851).
+- **[OpenChamber](https://github.com/openchamber/openchamber) · 22 PRs, 18 merged, 15 issues.** Fixed mobile chat layouts, worktree navigation, unread-reply handling, and sync reliability ([bounded WebSocket reconnects](https://github.com/openchamber/openchamber/pull/8300) and [prompt-anchored session transcripts](https://github.com/openchamber/openchamber/pull/8262)), and expanded extension APIs for [message links](https://github.com/openchamber/openchamber/pull/7851), [highlighted tool input](https://github.com/openchamber/openchamber/pull/8166), and [collapsed Work Status summaries](https://github.com/openchamber/openchamber/pull/8167).
 - **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) · 11 PRs, 10 merged, 4 issues.** Improved model fallback and agent reliability, including how the tool [distinguishes repeated file reads from legitimate progress](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1683).
-- **[OpenCode](https://github.com/anomalyco/opencode) · 2 PRs, 0 merged, 2 issues.** Proposed fixes for [Codex routing after sign-in](https://github.com/anomalyco/opencode/pull/67062) and YAML frontmatter parsing, plus improvements to subagent visibility.
+- **[OpenCode](https://github.com/anomalyco/opencode) · 3 PRs, 0 merged, 2 issues.** Proposed fixes for [Codex routing after sign-in](https://github.com/anomalyco/opencode/pull/67062), YAML frontmatter parsing, and HTTP 413 payload-rejection recovery, plus improvements to subagent visibility.
 - **[Dagu](https://github.com/dagucloud/dagu) · 1 PR, 1 merged, 1 issue.** Fixed queue controls so [the dequeue action only appears when it’s available](https://github.com/dagucloud/dagu/pull/4242).
 
 ## 🌍 Other interests
