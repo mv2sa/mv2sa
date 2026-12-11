@@ -75,11 +75,10 @@ I’m a software engineering manager at LinkedIn with over a decade of experienc
 
 ## 🤝 Recent upstream contributions
 
-**June 9–December 9, 2026:** I opened **37 pull requests**, of which **29 merged**, and filed **22 issues** across these four projects.
+**June 9–December 9, 2026:**
 
 - **[OpenChamber](https://github.com/openchamber/openchamber) · 22 PRs, 18 merged, 15 issues.** Fixed mobile chat layouts, worktree navigation, unread-reply handling, and sync reliability ([bounded WebSocket reconnects](https://github.com/openchamber/openchamber/pull/8300) and [prompt-anchored session transcripts](https://github.com/openchamber/openchamber/pull/8262)), and expanded extension APIs for [message links](https://github.com/openchamber/openchamber/pull/7851), [highlighted tool input](https://github.com/openchamber/openchamber/pull/8166), and [collapsed Work Status summaries](https://github.com/openchamber/openchamber/pull/8167).
 - **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) · 11 PRs, 10 merged, 4 issues.** Improved model fallback and agent reliability, including how the tool [distinguishes repeated file reads from legitimate progress](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1683).
-- **[OpenCode](https://github.com/anomalyco/opencode) · 3 PRs, 0 merged, 2 issues.** Proposed fixes for [Codex routing after sign-in](https://github.com/anomalyco/opencode/pull/67062), YAML frontmatter parsing, and HTTP 413 payload-rejection recovery, plus improvements to subagent visibility.
 - **[Dagu](https://github.com/dagucloud/dagu) · 1 PR, 1 merged, 1 issue.** Fixed queue controls so [the dequeue action only appears when it’s available](https://github.com/dagucloud/dagu/pull/4242).
 
 ## 🌍 Other interests
