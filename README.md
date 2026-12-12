@@ -6,7 +6,7 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 
 ## 🛠️ What I’m building
 
-**Terrarium monitoring and care tracking, plus OpenChamber extensions to see what your agents are doing and decide what model they try next.**
+**Terrarium monitoring and care tracking, plus OpenChamber extensions for agent activity, model fallbacks, and Codex reset forecasts.**
 
 ### 🌱 [Gaia Terrarium Tracker](https://github.com/mv2sa/gaia-terrarium-tracker) · Self-hosted web app
 
@@ -75,6 +75,25 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 **Copy a queue and review the diff**
 
 ![A queue is copied and pasted, then the diff is previewed before returning to the editor](https://raw.githubusercontent.com/mv2sa/omos-queues/main/docs/screenshots/copy-and-review.gif)
+
+</details>
+
+### 📊 [Codex reset forecast](https://github.com/mv2sa/openchamber-codex-reset-forecast) · OpenChamber extension
+
+**How likely is a global Codex usage limit reset?** See the 24-hour and 48-hour estimates alongside your own quota in **Usage**. If a refresh fails, the card shows the age of the saved forecast for up to 24 hours from the original update.
+
+<details>
+<summary>See a fresh forecast on desktop and a stale one on mobile</summary>
+
+*Data: [codex-reset.com](https://codex-reset.com/). Codex reset forecast 0.2.0 in stock OpenChamber 2.10.0, with synthetic data and a browser-emulated phone.*
+
+**Desktop**
+
+![Codex reset forecast on desktop showing a 12% chance of a reset in the next 24 hours and 22% in the next 48 hours](https://raw.githubusercontent.com/mv2sa/openchamber-codex-reset-forecast/d6dafc10124ce6673635ec1f1fb796698ba4b519/docs/screenshots/forecast-desktop.png)
+
+**Mobile**
+
+<img src="https://raw.githubusercontent.com/mv2sa/openchamber-codex-reset-forecast/d6dafc10124ce6673635ec1f1fb796698ba4b519/docs/screenshots/stale-mobile.png" alt="Mobile Usage card marking the saved forecast as stale and showing that it is 2 hours and 15 minutes old" width="390">
 
 </details>
 
