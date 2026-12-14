@@ -104,11 +104,20 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 
 ## 🤝 Recent upstream contributions
 
-**June 13 to December 13, 2026:** 35 of 44 pull requests merged, plus 25 issues filed across these three projects.
+**June 13 to December 13, 2026:** I opened 68 pull requests across eight public upstream repositories and filed 29 issues. At the end of the window, 35 PRs had merged, 17 were open, and 16 had closed without merging.
 
-- **[OpenChamber](https://github.com/openchamber/openchamber) · 31 PRs, 23 merged, 20 issues.** Fixed mobile chat layouts, worktree navigation, unread-reply handling, [streaming file downloads with cancellation](https://github.com/openchamber/openchamber/pull/8512), chat session state ([preserving reading position on queued follow-ups](https://github.com/openchamber/openchamber/pull/8507), [keeping worker prompts open](https://github.com/openchamber/openchamber/pull/8508), and [confirming before discarding typed notes on decline](https://github.com/openchamber/openchamber/pull/8552)), and sync reliability ([bounded WebSocket reconnects](https://github.com/openchamber/openchamber/pull/8300) and [prompt-anchored session transcripts](https://github.com/openchamber/openchamber/pull/8262)); expanded extension APIs for [message links](https://github.com/openchamber/openchamber/pull/7851), [highlighted tool input](https://github.com/openchamber/openchamber/pull/8166), and [collapsed Work Status summaries](https://github.com/openchamber/openchamber/pull/8167).
+### Open research
+
+- **Left to Solve · 10 open PRs.** Seven submissions went to [Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Amv2sa), including work on Erdős problems and the Legendre conjecture. Three went to [Left to Solve Biology](https://github.com/lefttosolve-bio/left-to-solve-biology/pulls?q=is%3Apr+author%3Amv2sa).
+- **[Open Problems Results](https://github.com/openproblems-bio/results) · 1 open PR.** Proposed [validation for result releases missing required task metadata](https://github.com/openproblems-bio/results/pull/9).
+
+### Developer tooling
+
+- **[OpenChamber](https://github.com/openchamber/openchamber) · 31 PRs, 23 merged, 4 open, 20 issues.** Fixed mobile chat layouts, worktree navigation, unread-reply handling, [streaming file downloads with cancellation](https://github.com/openchamber/openchamber/pull/8512), chat session state ([preserving reading position on queued follow-ups](https://github.com/openchamber/openchamber/pull/8507), [keeping worker prompts open](https://github.com/openchamber/openchamber/pull/8508), and [confirming before discarding typed notes on decline](https://github.com/openchamber/openchamber/pull/8552)), and sync reliability ([bounded WebSocket reconnects](https://github.com/openchamber/openchamber/pull/8300) and [prompt-anchored session transcripts](https://github.com/openchamber/openchamber/pull/8262)); expanded extension APIs for [message links](https://github.com/openchamber/openchamber/pull/7851), [highlighted tool input](https://github.com/openchamber/openchamber/pull/8166), and [collapsed Work Status summaries](https://github.com/openchamber/openchamber/pull/8167).
 - **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) · 11 PRs, 10 merged, 4 issues.** Improved model fallback and agent reliability, including how the tool [distinguishes repeated file reads from legitimate progress](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1683).
+- **[OpenCode](https://github.com/anomalyco/opencode) · 4 PRs, 2 open, 2 issues.** Proposed fixes for [MCP compatibility](https://github.com/anomalyco/opencode/pull/69728) and [Codex routing after login](https://github.com/anomalyco/opencode/pull/67062).
 - **[Dagu](https://github.com/dagucloud/dagu) · 2 PRs, 2 merged, 1 issue.** Fixed queue controls so [the dequeue action only appears when it’s available](https://github.com/dagucloud/dagu/pull/4242) and added [JSON output for `dagu status`](https://github.com/dagucloud/dagu/pull/4901) so scripts can read run and step status directly.
+- **[Antigravity Auth](https://github.com/cortexkit/antigravity-auth) · 9 PRs closed without merging, 2 issues.** Submitted fixes and tests for OpenCode provider setup, reconnects, and error handling.
 
 ## 🌍 Other interests
 
