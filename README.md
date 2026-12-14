@@ -6,18 +6,19 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 
 ## 🛠️ What I’m building
 
-**Terrarium monitoring and care tracking, plus OpenChamber extensions for agent activity, model fallbacks, and Codex reset forecasts.**
+**Self-hosted terrarium monitoring, OpenChamber extensions, and a toolkit for configuring and evaluating AI coding agents.**
 
 ### 🌱 [Gaia Terrarium Tracker](https://github.com/mv2sa/gaia-terrarium-tracker) · Self-hosted web app
 
-**A local dashboard and care log for one terrarium or many.** Start with manual records, or connect cameras and sensors if your setup has them. Open source under GPL-3.0, with Docker Compose and native Linux installs.
+**A local dashboard and care log for one terrarium or many.** Start with manual records, or connect cameras and sensors if your setup has them. Open source under GPL-3.0-or-later, with Docker Compose and native Linux installs.
 
 - **Follow enclosure conditions.** Track temperature and humidity across probes, compare readings with saved target ranges, and spot missing readings or sensor incidents.
+- **Review what needs attention.** The [fleet review queue](https://github.com/mv2sa/gaia-terrarium-tracker/blob/master/docs/features/keeper-ai-fleet-review.md) prioritizes sensor outages and readings outside target ranges across enclosures. Keeper AI can provide an optional read-only briefing.
 - **See what changed.** Browse camera frames, notes, and uploads on a timeline, or check a live camera view.
 - **Build a timelapse.** Turn saved camera photos from a date range into a downloadable video. Daily Best picks the clearest usable daylight frame from each day, and All Photos lets you filter out blurry, dark, or foggy frames.
 - **Keep a resident log.** Record care notes, weights, and lengths for each animal.
-- **Share a report.** Generate deterministic Markdown reports without an AI key, or enable optional opt-in Keeper AI reviews and weekly enrichment with your chosen provider.
-- **Protect enclosure data.** Back up and restore records with scheduled backups, storage health dashboards, and opt-in redacted observability.
+- **Share a report.** Generate deterministic Markdown reports without an AI key, or opt in to Keeper AI reviews and weekly enrichment with your chosen provider.
+- **Protect enclosure data.** Schedule backups, restore records, check storage health, and preview retention for archives and raw camera files. Redacted observability is opt-in.
 
 <details>
 <summary>Preview Gaia: Cloud Forest timelapse, overview, trends, and reports</summary>
@@ -63,7 +64,7 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 
 ### 🔀 [OMOS Queues](https://github.com/mv2sa/omos-queues) · OpenChamber extension
 
-**Give your agents a Plan B.** Choose which models OpenChamber tries next, reorder the fallback queue, and preview exactly what will change before you save. [See the queue editor](https://github.com/mv2sa/omos-queues/blob/main/docs/SCREENSHOTS.md)
+**Give your agents a Plan B.** Choose and reorder fallback models, preview the diff before saving, and move queues between installations with JSON export and import. You can keep a draft when you leave the editor. [See the queue editor](https://github.com/mv2sa/omos-queues/blob/main/docs/SCREENSHOTS.md)
 
 <details>
 <summary>Watch the model picker and diff preview</summary>
@@ -80,7 +81,7 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 
 ### 📊 [Codex reset forecast](https://github.com/mv2sa/openchamber-codex-reset-forecast) · OpenChamber extension
 
-**How likely is a global Codex usage limit reset?** See the 24-hour and 48-hour estimates alongside your own quota in **Usage**. If a refresh fails, the card shows the age of the saved forecast for up to 24 hours from the original update.
+**How likely is a global Codex usage limit reset?** See the 24-hour and 48-hour estimates alongside your own quota in **Usage**. Active reset or banked-grant announcements appear in place of the estimates. If a refresh fails, the card shows the age of the saved forecast for up to 24 hours from the original update.
 
 <details>
 <summary>See a fresh forecast on desktop and a stale one on mobile</summary>
@@ -97,13 +98,17 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 
 </details>
 
+### 🧰 [Agent Toolkit](https://github.com/mv2sa/agent-toolkit) · OpenCode V2 tooling
+
+**A repeatable setup for OpenCode.** It packages specialist agents, focused skills, and per-repository profiles, with a versioned installer and rollback. The [benchmarks](https://github.com/mv2sa/agent-toolkit/blob/main/benchmarks/reports/PHASE4_SUMMARY.md) track task outcomes, unnecessary delegation, and cost.
+
 ## 🤝 Recent upstream contributions
 
-**June 11 to December 11, 2026:** 34 merged pull requests across 43 opened, plus 24 issues filed.
+**June 13 to December 13, 2026:** 35 of 44 pull requests merged, plus 25 issues filed across these three projects.
 
-- **[OpenChamber](https://github.com/openchamber/openchamber) · 30 PRs, 23 merged, 19 issues.** Fixed mobile chat layouts, worktree navigation, unread-reply handling, [streaming file downloads with cancellation](https://github.com/openchamber/openchamber/pull/8512), chat session state ([preserving reading position on queued follow-ups](https://github.com/openchamber/openchamber/pull/8507), [keeping worker prompts open](https://github.com/openchamber/openchamber/pull/8508), and [confirming before discarding typed notes on decline](https://github.com/openchamber/openchamber/pull/8552)), and sync reliability ([bounded WebSocket reconnects](https://github.com/openchamber/openchamber/pull/8300) and [prompt-anchored session transcripts](https://github.com/openchamber/openchamber/pull/8262)); expanded extension APIs for [message links](https://github.com/openchamber/openchamber/pull/7851), [highlighted tool input](https://github.com/openchamber/openchamber/pull/8166), and [collapsed Work Status summaries](https://github.com/openchamber/openchamber/pull/8167).
+- **[OpenChamber](https://github.com/openchamber/openchamber) · 31 PRs, 23 merged, 20 issues.** Fixed mobile chat layouts, worktree navigation, unread-reply handling, [streaming file downloads with cancellation](https://github.com/openchamber/openchamber/pull/8512), chat session state ([preserving reading position on queued follow-ups](https://github.com/openchamber/openchamber/pull/8507), [keeping worker prompts open](https://github.com/openchamber/openchamber/pull/8508), and [confirming before discarding typed notes on decline](https://github.com/openchamber/openchamber/pull/8552)), and sync reliability ([bounded WebSocket reconnects](https://github.com/openchamber/openchamber/pull/8300) and [prompt-anchored session transcripts](https://github.com/openchamber/openchamber/pull/8262)); expanded extension APIs for [message links](https://github.com/openchamber/openchamber/pull/7851), [highlighted tool input](https://github.com/openchamber/openchamber/pull/8166), and [collapsed Work Status summaries](https://github.com/openchamber/openchamber/pull/8167).
 - **[oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) · 11 PRs, 10 merged, 4 issues.** Improved model fallback and agent reliability, including how the tool [distinguishes repeated file reads from legitimate progress](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1683).
-- **[Dagu](https://github.com/dagucloud/dagu) · 2 PRs, 1 merged, 1 issue.** Fixed queue controls so [the dequeue action only appears when it’s available](https://github.com/dagucloud/dagu/pull/4242), and proposed [JSON output for `dagu status`](https://github.com/dagucloud/dagu/pull/4901).
+- **[Dagu](https://github.com/dagucloud/dagu) · 2 PRs, 2 merged, 1 issue.** Fixed queue controls so [the dequeue action only appears when it’s available](https://github.com/dagucloud/dagu/pull/4242) and added [JSON output for `dagu status`](https://github.com/dagucloud/dagu/pull/4901) so scripts can read run and step status directly.
 
 ## 🌍 Other interests
 
