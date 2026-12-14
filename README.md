@@ -6,7 +6,7 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 
 ## 🛠️ What I’m building
 
-**Self-hosted terrarium monitoring, OpenChamber extensions, and a toolkit for configuring and evaluating AI coding agents.**
+**Self-hosted terrarium monitoring, a benchmark-validated OpenCode toolkit, and OpenChamber extensions.**
 
 ### 🌱 [Gaia Terrarium Tracker](https://github.com/mv2sa/gaia-terrarium-tracker) · Self-hosted web app
 
@@ -42,6 +42,10 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 ![Gaia reports showing timeframe and section controls, a generated summary, and the Markdown download button](assets/gaia/reports.webp)
 
 </details>
+
+### 🧰 [Agent Toolkit](https://github.com/mv2sa/agent-toolkit) · OpenCode V2 tooling
+
+**A repeatable, benchmark-validated setup for OpenCode.** It packages bounded specialist agents, minimal core skills, and per-repository profiles behind an immutable installer with drift checking and rollback. Across 609 live Harbor evaluations, the [benchmarks](https://github.com/mv2sa/agent-toolkit/blob/main/benchmarks/reports/PHASE4_SUMMARY.md) track task outcomes, delegation overhead, and cost, while a CI-enforced [skill ledger](https://github.com/mv2sa/agent-toolkit/blob/main/docs/SKILL_EVAL_LEDGER.md) blocks additions that do not beat the baseline.
 
 ### 🔎 [Agent Task Timeline](https://github.com/mv2sa/openchamber-agent-task-timeline) · OpenChamber extension
 
@@ -97,10 +101,6 @@ I’m a software engineering manager at LinkedIn with 14+ years of experience bu
 <img src="https://raw.githubusercontent.com/mv2sa/openchamber-codex-reset-forecast/d6dafc10124ce6673635ec1f1fb796698ba4b519/docs/screenshots/stale-mobile.png" alt="Mobile Usage card marking the saved forecast as stale and showing that it is 2 hours and 15 minutes old" width="390">
 
 </details>
-
-### 🧰 [Agent Toolkit](https://github.com/mv2sa/agent-toolkit) · OpenCode V2 tooling
-
-**A repeatable setup for OpenCode.** It packages specialist agents, focused skills, and per-repository profiles, with a versioned installer and rollback. The [benchmarks](https://github.com/mv2sa/agent-toolkit/blob/main/benchmarks/reports/PHASE4_SUMMARY.md) track task outcomes, unnecessary delegation, and cost.
 
 ## 🤝 Recent upstream contributions
 
