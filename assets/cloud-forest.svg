@@ -107,9 +107,8 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
     77%{opacity:.84;transform:skewX(2deg)}
   }
   @keyframes wash {0%,100%{opacity:.1;transform:translateX(-24px)}42%{opacity:.76;transform:translateX(18px)}77%{opacity:.43;transform:translateX(8px)}}
-  @keyframes cascade {to{stroke-dashoffset:-48}}
-  @keyframes foam {0%,100%{opacity:.34;transform:translateY(2px)}50%{opacity:.87;transform:translateY(-1px)}}
-  @keyframes spray {from{opacity:0;transform:scale(.5)}25%{opacity:.9}to{opacity:0;transform:translate(3px,-9px) scale(.6)}}
+  @keyframes cascade {to{stroke-dashoffset:-24}}
+  @keyframes foam {0%,100%{opacity:.34;transform:translateY(.6px)}50%{opacity:.68;transform:translateY(-.7px)}}
   @keyframes sway {0%,100%{transform:skewX(-2deg)}50%{transform:skewX(3.8deg)}}
   @keyframes rustle {
     0%,100%{transform:rotate(-2deg)}
@@ -149,7 +148,6 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
   .dapple {animation:wash 9s ease-in-out infinite}
   .water {animation:cascade .9s linear infinite}
   .foam {animation:foam 1.8s ease-in-out infinite}
-  .spray {animation:spray 1.5s ease-out infinite}
   .vine {animation:sway 8s ease-in-out infinite}
   .leaf {animation:rustle 6s ease-in-out infinite}
   .fern {animation:breeze 6s ease-in-out infinite}
@@ -171,11 +169,12 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <linearGradient id="valley" x2="0" y2="1"><stop stop-color="#4a9985"/><stop offset="1" stop-color="#bbe1a6"/></linearGradient>
  <linearGradient id="ridge" x2=".08" y2="1"><stop stop-color="#247377"/><stop offset="1" stop-color="#7cbe95"/></linearGradient>
  <linearGradient id="haze" x2="0" y2="1"><stop stop-color="#e1f8c3" stop-opacity="0"/><stop offset="1" stop-color="#c3efd5" stop-opacity=".74"/></linearGradient>
- <clipPath id="falls"><path d="M609 82Q628 79 650 81C648 102 656 120 661 140H599Q612 103 609 82Z"/></clipPath>
- <linearGradient id="fall"><stop stop-color="#57a897"/><stop offset=".3" stop-color="#b9edc7"/><stop offset=".68" stop-color="#72baae"/><stop offset="1" stop-color="#63aa99"/></linearGradient>
- <radialGradient id="pool"><stop stop-color="#e6ffe2" stop-opacity=".96"/><stop offset="1" stop-color="#defce7" stop-opacity="0"/></radialGradient>
+ <clipPath id="falls"><path d="M595 72Q602 70 610 71Q609 87 614 107H590Q596 86 595 72ZM612 72L616 72Q616 94 621 105H616Z"/></clipPath>
+ <linearGradient id="fall"><stop stop-color="#7ab9ac"/><stop offset=".35" stop-color="#bce6ca"/><stop offset=".69" stop-color="#99d4c2"/><stop offset="1" stop-color="#76b2a7"/></linearGradient>
+ <radialGradient id="pool"><stop stop-color="#d4f4d8" stop-opacity=".87"/><stop offset="1" stop-color="#c4ece3" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bluff" x2=".05" y2="1"><stop stop-color="#528e7d"/><stop offset="1" stop-color="#87beaa"/></linearGradient>
  <clipPath id="lagoon">
-  <path d="M233 105C288 100 328 100 354 97Q370 95 402 96L446 98C495 98 505 108 543 109Q601 112 625 121L699 120V170H233Z"/>
+  <path d="M233 105C288 100 328 100 354 97Q370 95 402 96L446 98C495 98 505 108 543 109Q571 108 596 105L621 105Q660 108 699 120V170H233Z"/>
  </clipPath>
  <linearGradient id="lake" gradientUnits="userSpaceOnUse" x1="400" y1="96" x2="400" y2="157">
   <stop stop-color="#88dcca"/><stop offset=".29" stop-color="#47bcb4"/><stop offset=".68" stop-color="#228d91"/><stop offset="1" stop-color="#116569"/>
@@ -314,6 +313,22 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  </g>
  <path fill="url(#ridge)" d="M0 28Q180 5 249 59Q325 62 355 84Q370 78 404 98Q465 133 548 86L619 75L667 78Q816 16 900 57V203H0Z"/>
  <path fill="url(#ridge)" d="M0 198L0 82q4 -9 9 0L9 83q7 -11 14 0L23 87q8 -12 17 0L40 92q8 -7 16 0L56 100q5 -15 10 0L66 103q8 -15 16 0L82 102q7 -9 15 0L97 105q6 -3 12 0L109 96q6 -5 12 0L121 95q8 -17 17 0L138 95q5 -16 11 0L149 88q8 -2 16 0L165 83q6 -11 12 0L177 75q4 -3 9 0L186 75q4 -13 9 0L195 75q7 -18 15 0L210 70q7 -9 14 0L224 72q7 -14 15 0L239 78q5 -6 10 0L249 80q8 -3 16 0L265 82q6 -4 13 0L278 82q7 -12 15 0L293 76q6 -8 12 0L305 77q5 -12 10 0L315 77q7 -11 15 0L330 84q9 -17 18 0L348 87q5 -16 10 0L358 85q5 -18 10 0L368 91q9 -7 18 0L386 95q7 -4 14 0L400 98q7 -12 14 0L414 100q8 -9 17 0L431 97q8 -16 16 0L447 102q7 -3 14 0L461 102q6 -8 13 0L474 100q7 -18 14 0L488 91q7 -12 15 0L503 88q5 -9 10 0L513 82q7 -9 14 0L527 81q7 -6 15 0L542 72q6 -18 12 0L554 73q7 -14 15 0L569 69q6 -11 12 0L581 71q7 -7 15 0L596 72q6 -4 12 0L608 74q5 -11 10 0L618 80q6 -16 12 0L630 78q5 -15 10 0L640 80q5 -17 11 0L651 80q9 -10 18 0L669 90q5 -6 11 0L680 86q8 -6 16 0L696 86q7 -3 14 0L710 92q9 -8 18 0L728 88q7 -9 15 0L743 93q6 -10 12 0L755 98q7 -9 15 0L770 96q5 -9 10 0L780 102q7 -16 15 0L795 103q5 -5 10 0L805 99q5 -13 11 0L816 101q5 -14 11 0L827 98q9 -6 18 0L845 89q5 -15 11 0L856 82q4 -18 9 0L865 82q7 -18 14 0L879 75q8 -8 17 0L896 74q7 -3 15 0V202H0Z"/>
+ <!-- A distant split cascade, behind the nearer banks and the valley haze. -->
+ <g id="distant-falls">
+  <path fill="url(#bluff)" d="M540 99Q560 89 570 75Q572 68 582 69Q587 64 593 69L620 68Q632 59 640 69Q654 66 681 94L690 112H540Z"/>
+  <path fill="#679f89" d="M561 86L575 76L584 73L591 71L597 74L592 88L587 90L581 102H569ZM616 72Q625 66 638 76L646 99H632L623 89L621 76Z"/>
+  <g clip-path="url(#falls)">
+   <path d="M589 69H624V108H589Z" fill="url(#fall)"/>
+   <path d="M596 70Q597 88 593 103L600 85L601 70ZM602 70Q601 79 604 98L606 70ZM609 69L608 84L612 105ZM613 70L619 102L615 70Z" fill="#d9f5d5" opacity=".55"/>
+   <g fill="none" stroke="#e0f8db" opacity=".68" stroke-linecap="round">
+    <path class="water" stroke-width="1.35" stroke-dasharray="10 5 2 7" d="M598 69Q598 90 594 108M604 61Q604 82 605 107M614 67Q614 86 619 107"/>
+    <path class="water" stroke-width="1" stroke-dasharray="4 8 7 5" style="animation-duration:1.16s" d="M600 60Q600 83 599 106M608 67Q607 88 610 107"/>
+   </g>
+  </g>
+  <path fill="#6ca187" d="M575 76Q584 65 596 72L590 73L588 79L584 76ZM608 73Q613 69 624 72L619 75L617 80L615 73Z"/>
+  <path fill="#458678" d="M531 105Q550 86 557 92Q560 83 571 88Q574 77 584 83Q587 90 591 89L594 104L564 110H533ZM614 104Q614 94 622 95Q618 84 631 86Q640 74 651 80Q660 75 669 86Q679 83 689 94L690 110Z"/>
+  <ellipse cx="604" cy="101" rx="33" ry="10" fill="url(#pool)"/>
+ </g>
  <path d="M0 86H900V180H0Z" fill="url(#haze)"/>
  <!-- The far bank and its reflection meet at the upper edge of the lagoon. -->
  <path fill="#418575" d="M267 110Q282 87 307 94Q327 81 350 96Q363 92 372 97C389 96 399 92 414 94Q417 88 424 91Q436 82 448 92Q457 89 470 97Q488 87 507 98Q532 93 559 104L607 109V154H275Z"/>
@@ -322,9 +337,10 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
   <path fill="#277f7a" opacity=".63" d="M232 97L353 95L350 100L330 101L341 103L320 105L325 109L289 103H232ZM399 94H586V121L555 116L511 114L519 112L476 109L460 107L477 106L443 103L429 105L431 102L406 100Z"/>
   <path fill="#206d68" opacity=".53" d="M237 102L300 103L293 107L320 110L306 112L325 115L316 117L337 120L328 122Q357 125 362 129L344 131Q358 132 365 136L342 153H250ZM700 115L638 124L599 123L571 119L582 123L545 125L572 131L554 133L613 145H694Z"/>
   <ellipse cx="369" cy="106" rx="62" ry="16" fill="url(#sun-on-water)" opacity=".69"/>
+  <path fill="#bcf1da" opacity=".54" d="M590 105H620L613 107L618 108L601 109L610 110L594 111L600 110L589 108L596 107ZM595 112H605L595 113Z"/>
   <g fill="none" stroke="#a2f4df" stroke-width="1.15" stroke-linecap="round" opacity=".77">
    <path d="M304 105l10 .4 11 -.5M342 101l11 -.4 5 .4M367 99l9 .2 8 -.6M386 103l6 -.4 9 .6M411 100l8 .6M438 102l9 .3M489 109l11 .2M560 116l12 .4M575 136l18 -.4M597 140l14 .3"/>
-   <path d="M334 113l11 -.8 11 .9M353 117l14 .6M381 114l11 -.9M398 108l9 .2 14 -.9M429 111l15 -.4M451 108l9 .5M470 112l8 -.5M307 114l7 .1M340 126l7 .6"/>
+   <path d="M334 113l11 -.8 11 .9M353 117l14 .6M381 114l11 -.9M398 108l9 .2 14 -.9M429 111l15 -.4M451 108l9 .5M470 112l8 -.5M307 114l7 .1M340 126l7 .6M605 112l6 .4M598 116l7 -.4"/>
   </g>
   <g transform="translate(363 108)">
    <g transform="translate(-18 -2) scale(.7)"><use xlink:href="#wave" class="ripple" style="animation-delay:-.48s"/></g>
@@ -335,35 +351,9 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
    <g transform="translate(-17 3) scale(.56 .43)"><use xlink:href="#reflection" class="glint" style="animation-delay:-.57s"/></g>
   </g>
  </g>
- <path fill="#36786a" d="M578 85Q586 75 594 79Q596 72 605 75Q612 72 616 81H635Q652 75 659 80Q672 72 678 86L659 105L652 122L609 117L602 90Z"/>
- <path fill="#479180" d="M580 85Q595 78 608 80L645 81Q661 76 668 87L655 90L651 116L642 119L607 115L608 92Z"/>
- <g clip-path="url(#falls)">
-  <path d="M600 78H662V146H600Z" fill="url(#fall)"/>
-  <path fill="#d9f9d2" opacity=".75" d="M612 79L619 79Q622 120 610 143ZM625 80L638 80L635 92L639 134L630 121L631 136Z M642 80L648 80L651 130Z"/>
-  <g fill="none" stroke="#f7ffde" stroke-linecap="round">
-   <path class="water" stroke-width="2.7" stroke-dasharray="19 7 3 19" d="M614 77Q616 97 608 140M630 62Q630 104 627 143M646 51Q644 101 653 146"/>
-   <path class="water" stroke-width="1.7" stroke-dasharray="4 17 11 16" style="animation-duration:.72s" d="M618 70Q618 117 616 140M636 56Q634 91 641 140M642 76Q642 98 646 138"/>
-   <path class="water" stroke-width="2" stroke-dasharray="7 11 4 26" style="animation-duration:1.15s" d="M623 51Q624 111 621 141M649 72L656 136"/>
-  </g>
- </g>
- <path stroke="#d6fada" stroke-width="1.7" fill="none" d="M610 84Q610 81 618 81Q630 79 635 80T646 81L649 84"/>
- <path fill="#4e8e73" d="M594 81Q603 73 612 85L610 91L605 94L604 108L598 96L585 92Z M644 87Q650 80 656 83L670 94L657 120L654 101L648 95Z"/>
- <path fill="#76ab7e" d="M590 82Q609 74 613 85L603 83L601 87Z M644 87Q650 79 663 83L654 85L652 92Z"/>
- <g clip-path="url(#falls)">
-  <g transform="translate(628 90) scale(.69)"><use xlink:href="#reflection" class="glint" style="animation-delay:-2.15s"/></g>
-  <g transform="translate(640 103) scale(.64)"><use xlink:href="#reflection" class="glint" style="animation-delay:-1.2s"/></g>
-  <g transform="translate(618 116) scale(.6)"><use xlink:href="#reflection" class="glint" style="animation-delay:-.15s"/></g>
- </g>
- <ellipse cx="630" cy="131" rx="50" ry="17" fill="url(#pool)"/>
- <g fill="#e1ffe5">
-  <path class="foam" d="M596 138Q600 126 612 130Q619 120 626 129Q638 114 646 128Q655 124 666 135L656 146H596Z"/>
-  <g transform="translate(612 130)"><circle class="spray" r="2"/></g>
-  <g transform="translate(623 133)"><circle class="spray" style="animation-delay:-.9s" r="1.7"/></g>
-  <g transform="translate(636 129)"><circle class="spray" style="animation-delay:-.5s" r="2.3"/></g>
- </g>
- <g class="mist" fill="url(#pool)" opacity=".54">
-  <ellipse cx="619" cy="135" rx="55" ry="9"/><ellipse cx="645" cy="129" rx="31" ry="8"/>
- </g>
+ <path class="foam" fill="#d6f1d8" d="M585 105Q590 101 594 103Q600 98 604 102Q611 98 615 103Q619 101 623 105Q604 107 585 105Z"/>
+ <ellipse class="mist" cx="600" cy="104" rx="26" ry="6" fill="url(#pool)" opacity=".66"/>
+ <path fill="#2b7368" d="M618 108Q620 99 629 102Q630 96 637 97Q642 89 655 91L683 104L683 120L643 117L657 115L634 114L645 111Z"/>
  <path fill="#0c5954" d="M0 12C157 83 208 43 259 94Q289 108 322 112L340 147L449 180L600 149L666 152L684 95Q734 90 777 43L900 -10V193H0Z"/>
  <path fill="#13594e" d="M0 198L0 112q6 -5 12 0L12 116q5 -13 11 0L23 113q8 -10 17 0L40 122q5 -2 10 0L50 120q7 -10 15 0L65 118q6 -6 13 0L78 115q8 -9 16 0L94 112q8 -11 17 0L111 115q6 -13 13 0L124 110q4 -7 9 0L133 112q6 -7 12 0L145 115q8 -6 16 0L161 121q7 -5 15 0L176 121q9 -2 19 0L195 133q6 -5 13 0L208 135q6 -9 13 0L221 133q9 -16 19 0L240 138q7 -19 15 0L255 132q7 -13 14 0L269 134q6 -18 12 0L281 135q5 -15 11 0L292 141q9 -6 19 0L311 141q9 -6 19 0L330 152q4 -2 9 0L339 154q9 -2 18 0L357 163q8 -17 17 0L374 163q6 -16 13 0L387 158q9 -12 19 0L406 160q4 -8 9 0L415 158q6 -14 12 0L427 161q7 -17 14 0L441 161q6 -4 12 0L453 155q9 -12 19 0L472 156q7 -10 15 0L487 159q5 -2 10 0L497 162q4 -16 9 0L506 160q7 -18 14 0L520 159q5 -7 11 0L531 159q6 -11 12 0L543 160q8 -6 17 0L560 157q7 -4 14 0L574 146q7 -13 14 0L588 141q5 -7 11 0L599 140q7 -17 14 0L613 134q8 -19 16 0L629 135q5 -2 10 0L639 137q5 -3 11 0L650 133q8 -5 17 0L667 138q6 -3 12 0L679 135q8 -14 17 0L696 130q6 -3 12 0L708 133q8 -6 17 0L725 126q9 -19 18 0L743 119q6 -13 13 0L756 112q7 -15 15 0L771 109q7 -4 14 0L785 109q7 -13 15 0L800 114q7 -18 15 0L815 112q8 -12 17 0L832 119q9 -8 18 0L850 117q7 -17 14 0L864 122q8 -7 17 0L881 113q9 -9 19 0V202H0Z"/>
  <g fill="url(#light)">
