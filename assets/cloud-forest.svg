@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="title description">
 <title id="title">Cloud Forest · GitHub contributions</title>
-<desc id="description">September 30 to December 22, 2026. Each fern represents a week, oldest first. Heights show contributions: 194, 231, 284, 142, 139, 95, 181, 71, 115, 162, 248, 336. A side-view dragonfly marks a week with an upstream pull request merged. A snail rests on the left branch, a blue butterfly flutters over the lagoon, and a ladybird explores a leaf on the right.</desc>
+<desc id="description">September 30 to December 22, 2026. Each fern represents a week, oldest first. Heights show contributions: 194, 231, 284, 142, 139, 95, 181, 71, 115, 162, 248, 336. A side-view dragonfly marks a week with an upstream pull request merged. Two centipedes cross the log beneath the gecko. A snail rests on the left branch, a blue butterfly flutters over the lagoon, and a ladybird explores a leaf on the right.</desc>
 <style>
 text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-nums}
 .value {fill:#f5f7d8;font-size:24px;font-weight:600;text-anchor:middle}
@@ -44,14 +44,25 @@ to{opacity:1;transform:translate(0,0) rotate(0)}
 }
 @keyframes part-lips {0%,35%,45.6%,100%{transform:scaleY(0);opacity:0} 36.7%,43.9%{transform:scaleY(1);opacity:1}}
 @keyframes scuttle {
-0%{transform:translate(-220px,12px) rotate(-5deg);opacity:0}
-10%{transform:translate(-163px,8px) rotate(-5deg);opacity:1}
-28%{transform:translate(-63px,1px) rotate(-2deg)}
-44%{transform:translate(31px,-2px)}
-63%{transform:translate(147px,-4px) rotate(-1deg)}
-83%{transform:translate(252px,-5px) rotate(1deg)}
+0%{transform:translate(-220px,8px) rotate(-5deg);opacity:0}
+10%{transform:translate(-163px,4px) rotate(-3deg);opacity:1}
+28%{transform:translate(-63px,0) rotate(-1deg)}
+44%{transform:translate(31px,-1px) rotate(1deg)}
+54%{transform:translate(92px,1px) rotate(1deg)}
+63%{transform:translate(147px,0) rotate(-2deg)}
+83%{transform:translate(252px,-5px) rotate(-1deg)}
 93%{transform:translate(308px,-3px) rotate(3deg);opacity:1}
 100%{transform:translate(350px,-1px) rotate(4deg);opacity:0}
+}
+@keyframes climb {
+0%{transform:translate(163px,24px) rotate(3deg);opacity:0}
+11%{transform:translate(105px,19px) rotate(6deg);opacity:1}
+30%{transform:translate(5px,4px) rotate(8deg)}
+47%{transform:translate(-85px,-2px) rotate(3deg)}
+68%{transform:translate(-196px,-5px) rotate(2deg)}
+84%{transform:translate(-280px,-9px) rotate(4deg)}
+94%{transform:translate(-333px,-14px) rotate(6deg);opacity:1}
+100%{transform:translate(-365px,-18px) rotate(8deg);opacity:0}
 }
 @keyframes ripple-body {0%,100%{transform:translateY(-1.4px)}50%{transform:translateY(1.4px)}}
 @keyframes stride {0%,100%{transform:skewX(-26deg)}50%{transform:skewX(26deg)}}
@@ -177,9 +188,10 @@ to{opacity:0;transform:translate(11px) scaleX(.12)}
 21%,25%,29%,33%,37%,41%,45%,49%,53%,57%,61%,65%,69%,73%,77%,81%{transform:scaleY(1.04) rotate(4deg)}
 }
 @keyframes flutter-far {
-0%,17%,85%,100%{transform:rotate(0)}
-19%,23%,27%,31%,35%,39%,43%,47%,51%,55%,59%,63%,67%,71%,75%,79%,83%{transform:rotate(14deg) scale(1.42,.77)}
-21%,25%,29%,33%,37%,41%,45%,49%,53%,57%,61%,65%,69%,73%,77%,81%{transform:rotate(-9deg) scale(1,1.04)}
+0%,17%,85%,100%{transform:scaleY(1) rotate(0)}
+8%,94%{transform:scaleY(.91) rotate(-6deg)}
+19%,23%,27%,31%,35%,39%,43%,47%,51%,55%,59%,63%,67%,71%,75%,79%,83%{transform:scaleY(-.4) rotate(32deg)}
+21%,25%,29%,33%,37%,41%,45%,49%,53%,57%,61%,65%,69%,73%,77%,81%{transform:scaleY(1.04) rotate(11deg)}
 }
 .snail-neck {transform-origin:-8px 0;animation:stretch-neck 9s ease-in-out infinite}
 .eye-stalks {animation:explore 9s ease-in-out infinite}
@@ -200,6 +212,9 @@ to{opacity:0;transform:translate(11px) scaleX(.12)}
 .feelers {animation:feel .9s ease-in-out infinite}
 .centipede .legs {animation-duration:.18s}
 .centipede .feelers {animation-duration:.6s}
+.climber {animation:climb 9s linear -.6s infinite}
+.climber .segment,.climber .feelers {animation-duration:.75s}
+.climber .legs {animation-duration:.225s}
 .isopod {animation:forage 9s ease-in-out var(--phase) infinite}
 .turn {animation:turn 9s ease-in-out var(--phase) infinite}
 .look {animation:look 9s ease-in-out var(--phase) infinite}
@@ -277,8 +292,16 @@ to{opacity:0;transform:translate(11px) scaleX(.12)}
 <circle cx="5.45" cy="-7.3" r=".83" fill="#fff6cb"/>
 </g>
 <g id="butterfly-detail" stroke-linejoin="round">
-<g id="far-wing">
-<path d="M0 .8C-7-3.5-10.5-13.6-8-19.6Q-6.2-23.2-3.2-19Q1.8-10.5 0 .8Z" fill="#226bba" stroke="#8be6ff" stroke-width="1"/>
+<g id="far-wing" stroke-linejoin="round">
+<path d="M0 .8C-7-3.5-10.5-13.6-8-19.6Q-6.2-23.2-3.2-19Q1.8-10.5 0 .8Z" fill="#142e5a" stroke="#8be6ff" stroke-width="1"/>
+<path d="M-.6-.6Q-8.7-10-6.9-17Q-1.2-16-.6-.6" fill="#269de0"/>
+<path d="M-.6-.6L-6-15.7M-3-8L-2.8-12" stroke="#174784" stroke-width=".68" fill="none"/>
+<circle cx="-6.2" cy="-19.1" r=".84" fill="#fff5c6"/><circle cx="-4.1" cy="-17.4" r=".67" fill="#fff5c6"/>
+<path d="M0 0Q-6.5 3.5-11.7 2.4Q-15.2 3-16.6-.3Q-20-3-17.5-7.2C-14-12.2-6.8-10.6 0 0Z" fill="#132e55" stroke="#77cbe2" stroke-width=".9"/>
+<path d="M-.6-.4Q-10.7 2.8-15.9-5Q-13.4-13-.6-.4" fill="#167aca"/>
+<path d="M-1-.4L-13.5-6.9M-1 0L-13.8-2.2" stroke="#174784" fill="none" stroke-width=".67"/>
+<circle cx="-12.6" cy="-4.2" r="2.1" fill="#162545" stroke="#efa948" stroke-width=".95"/>
+<circle cx="-12.8" cy="-4.5" r=".68" fill="#fffbd1"/>
 </g>
 <g id="near-wing" stroke-linejoin="round">
 <path d="M.2 1C-9.2-.5-14.5-11-14-20C-13.6-26.5-4.9-20.4-2.1-13Q.8-5 .2 1Z" fill="#14233f" stroke="#91e3f6" stroke-width=".95"/>
@@ -588,11 +611,17 @@ to{opacity:0;transform:translate(11px) scaleX(.12)}
 <path fill="url(#far-arm)" stroke="#356835" d="M475 138Q485 124 499 130Q502 141 513 149Q517 153 513 156Q507 158 501 153Q491 142 480 148Z"/>
 <path d="M508 153Q514 150 524 149M509 153Q519 152 528 154M509 154Q521 156 524 159" fill="none" stroke="#498a3d" stroke-width="3.2" stroke-linecap="round"/>
 <g fill="#75ae46"><circle cx="524" cy="149" r="2.3"/><circle cx="528" cy="154" r="2.3"/><circle cx="524" cy="159" r="2.3"/></g>
-<g transform="translate(390 183)"><g class="centipede"><ellipse cy="3" rx="29" ry="4" fill="#23191a" opacity=".55"/><g transform="translate(-22.4 0)"><g class="segment" style="animation-delay:-0.000s"><path d="M0 0Q-6-4-11-2M0 0Q-5 4-10 4" fill="none" stroke="#fba54a" stroke-width="1.3"/><g transform="scale(1 .65)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.000s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-19.2 0)"><g class="segment" style="animation-delay:-0.034s"><g transform="scale(1 .77)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.032s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-16 0)"><g class="segment" style="animation-delay:-0.068s"><g transform="scale(1 .89)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.064s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-12.8 0)"><g class="segment" style="animation-delay:-0.102s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.096s"/><use xlink:href="#plate"/></g></g><g transform="translate(-9.6 0)"><g class="segment" style="animation-delay:-0.136s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.128s"/><use xlink:href="#plate"/></g></g><g transform="translate(-6.4 0)"><g class="segment" style="animation-delay:-0.170s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.160s"/><use xlink:href="#plate"/></g></g><g transform="translate(-3.2 0)"><g class="segment" style="animation-delay:-0.204s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.192s"/><use xlink:href="#plate"/></g></g><g transform="translate(0 0)"><g class="segment" style="animation-delay:-0.238s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.224s"/><use xlink:href="#plate"/></g></g><g transform="translate(3.2 0)"><g class="segment" style="animation-delay:-0.272s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.256s"/><use xlink:href="#plate"/></g></g><g transform="translate(6.4 0)"><g class="segment" style="animation-delay:-0.306s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.288s"/><use xlink:href="#plate"/></g></g><g transform="translate(9.6 0)"><g class="segment" style="animation-delay:-0.340s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.320s"/><use xlink:href="#plate"/></g></g><g transform="translate(12.8 0)"><g class="segment" style="animation-delay:-0.374s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.352s"/><use xlink:href="#plate"/></g></g><g transform="translate(16 0)"><g class="segment" style="animation-delay:-0.408s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.384s"/><use xlink:href="#plate"/></g></g><g transform="translate(19.2 0)"><g class="segment" style="animation-delay:-0.442s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.416s"/><use xlink:href="#plate"/></g></g><g transform="translate(22.4 0)"><g class="segment" style="animation-delay:-0.476s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.448s"/><use xlink:href="#plate"/><g transform="translate(3 0)">
+<g transform="translate(390 190)"><g class="centipede"><ellipse cy="3" rx="29" ry="4" fill="#23191a" opacity=".55"/><g transform="translate(-22.4 0)"><g class="segment" style="animation-delay:-0.000s"><path d="M0 0Q-6-4-11-2M0 0Q-5 4-10 4" fill="none" stroke="#fba54a" stroke-width="1.3"/><g transform="scale(1 .65)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.000s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-19.2 0)"><g class="segment" style="animation-delay:-0.034s"><g transform="scale(1 .77)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.032s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-16 0)"><g class="segment" style="animation-delay:-0.068s"><g transform="scale(1 .89)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.064s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-12.8 0)"><g class="segment" style="animation-delay:-0.102s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.096s"/><use xlink:href="#plate"/></g></g><g transform="translate(-9.6 0)"><g class="segment" style="animation-delay:-0.136s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.128s"/><use xlink:href="#plate"/></g></g><g transform="translate(-6.4 0)"><g class="segment" style="animation-delay:-0.170s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.160s"/><use xlink:href="#plate"/></g></g><g transform="translate(-3.2 0)"><g class="segment" style="animation-delay:-0.204s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.192s"/><use xlink:href="#plate"/></g></g><g transform="translate(0 0)"><g class="segment" style="animation-delay:-0.238s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.224s"/><use xlink:href="#plate"/></g></g><g transform="translate(3.2 0)"><g class="segment" style="animation-delay:-0.272s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.256s"/><use xlink:href="#plate"/></g></g><g transform="translate(6.4 0)"><g class="segment" style="animation-delay:-0.306s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.288s"/><use xlink:href="#plate"/></g></g><g transform="translate(9.6 0)"><g class="segment" style="animation-delay:-0.340s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.320s"/><use xlink:href="#plate"/></g></g><g transform="translate(12.8 0)"><g class="segment" style="animation-delay:-0.374s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.352s"/><use xlink:href="#plate"/></g></g><g transform="translate(16 0)"><g class="segment" style="animation-delay:-0.408s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.384s"/><use xlink:href="#plate"/></g></g><g transform="translate(19.2 0)"><g class="segment" style="animation-delay:-0.442s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.416s"/><use xlink:href="#plate"/></g></g><g transform="translate(22.4 0)"><g class="segment" style="animation-delay:-0.476s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.448s"/><use xlink:href="#plate"/><g transform="translate(3 0)">
 <path class="feelers" d="M1 0Q7-9 13-6M1 0Q8 1 11-2" fill="none" stroke="#ffc578" stroke-width="1.1" stroke-linecap="round"/>
 <ellipse rx="3.4" ry="3.5" fill="#e95731" stroke="#5b271e" stroke-width=".8"/>
 <circle cx="1.4" cy="-.7" r="1.1" fill="#23191a"/>
-</g></g></g></g></g><g transform="translate(572 155) scale(1)" style="--phase:-2.15s">
+</g></g></g></g></g>
+<g transform="translate(545 220)"><g class="centipede climber" transform="rotate(8)"><g transform="scale(-.9 .9)"><ellipse cy="3" rx="23" ry="4" fill="#23191a" opacity=".55"/><g transform="translate(-16 0)"><g class="segment" style="animation-delay:-0.000s"><path d="M0 0Q-6-4-11-2M0 0Q-5 4-10 4" fill="none" stroke="#fba54a" stroke-width="1.3"/><g transform="scale(1 .65)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.000s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-12.8 0)"><g class="segment" style="animation-delay:-0.043s"><g transform="scale(1 .77)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.040s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-9.6 0)"><g class="segment" style="animation-delay:-0.085s"><g transform="scale(1 .89)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.080s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-6.4 0)"><g class="segment" style="animation-delay:-0.128s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.120s"/><use xlink:href="#plate"/></g></g><g transform="translate(-3.2 0)"><g class="segment" style="animation-delay:-0.170s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.160s"/><use xlink:href="#plate"/></g></g><g transform="translate(0 0)"><g class="segment" style="animation-delay:-0.213s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.200s"/><use xlink:href="#plate"/></g></g><g transform="translate(3.2 0)"><g class="segment" style="animation-delay:-0.255s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.240s"/><use xlink:href="#plate"/></g></g><g transform="translate(6.4 0)"><g class="segment" style="animation-delay:-0.298s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.280s"/><use xlink:href="#plate"/></g></g><g transform="translate(9.6 0)"><g class="segment" style="animation-delay:-0.340s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.320s"/><use xlink:href="#plate"/></g></g><g transform="translate(12.8 0)"><g class="segment" style="animation-delay:-0.383s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.360s"/><use xlink:href="#plate"/></g></g><g transform="translate(16 0)"><g class="segment" style="animation-delay:-0.425s"><use xlink:href="#joint" class="legs" style="animation-delay:-0.400s"/><use xlink:href="#plate"/><g transform="translate(3 0)">
+<path class="feelers" d="M1 0Q7-9 13-6M1 0Q8 1 11-2" fill="none" stroke="#ffc578" stroke-width="1.1" stroke-linecap="round"/>
+<ellipse rx="3.4" ry="3.5" fill="#e95731" stroke="#5b271e" stroke-width=".8"/>
+<circle cx="1.4" cy="-.7" r="1.1" fill="#23191a"/>
+</g></g></g></g></g></g>
+<g transform="translate(572 155) scale(1)" style="--phase:-2.15s">
 <g class="isopod"><g class="turn">
 <ellipse rx="13" ry="2.2" cy="1" fill="#1b3729" opacity=".5"/>
 <use class="legs" xlink:href="#tiny-legs"/>
