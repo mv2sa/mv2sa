@@ -26,6 +26,31 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
   @keyframes step {0%,36%,66%,100%{transform:translate(0,0) rotate(0)} 43%{transform:translate(1px,-6px) rotate(-9deg)} 49%,55%{transform:translate(6px,-1px) rotate(-4deg)} 60%{transform:translate(5px,-5px) rotate(-2deg)}}
   @keyframes drift {0%,100%{transform:translate(0,0)}50%{transform:translate(13px,1px)}}
   @keyframes cloud {from{transform:translate(-18px,0)}to{transform:translate(20px,-2px)}}
+  @keyframes cross-valley {
+    0%{transform:translate(-212px,28px);opacity:0}
+    14%{transform:translate(-149px,22px);opacity:1}
+    36%{transform:translate(-50px,4px)}
+    52%{transform:translate(22px,-3px)}
+    68%{transform:translate(94px,3px)}
+    85%{transform:translate(171px,0px);opacity:1}
+    97%,100%{transform:translate(225px,-9px);opacity:0}
+  }
+  @keyframes wingbeat {
+    0%,31%,62%,100%{transform:scaleY(.92)}
+    16%,47%{transform:scaleY(-.62)}
+    76%{transform:scaleY(.44)}
+  }
+  @keyframes glide {0%,100%{transform:translateY(-2px) rotate(-7deg)}50%{transform:translateY(3px) rotate(8deg)}}
+  @keyframes glisten {
+    0%,60%,100%{opacity:0;transform:translateY(-5px) scale(.15)}
+    72%{opacity:1;transform:translateY(0) scale(1)}
+    84%{opacity:0;transform:translateY(6px) scale(.24)}
+  }
+  @keyframes ripple {
+    from{opacity:0;transform:translate(-7px) scaleX(.2)}
+    46%{opacity:1;transform:translate(0) scaleX(1)}
+    to{opacity:0;transform:translate(11px) scaleX(.12)}
+  }
   @keyframes sunbeam {
     0%,100%{opacity:.28;transform:skewX(-4deg)}
     37%{opacity:.96;transform:skewX(3deg)}
@@ -52,6 +77,11 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
   .mist {animation:drift 11s ease-in-out infinite}
   .cloud {animation:cloud 13s ease-in-out alternate infinite}
   .far-cloud {animation:cloud 19s ease-in-out -9s alternate-reverse infinite}
+  .flight {animation:cross-valley 9s linear -1s infinite}
+  .wings {animation:wingbeat 1.5s ease-in-out infinite}
+  .bird {animation:glide 3s ease-in-out infinite}
+  .glint {animation:glisten 3s ease-in-out infinite}
+  .ripple {animation:ripple 2.25s ease-in-out infinite}
   .rays {animation:sunbeam 9s ease-in-out infinite}
   .dapple {animation:wash 9s ease-in-out infinite}
   .water {animation:cascade .9s linear infinite}
@@ -124,6 +154,13 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <g id="spark">
   <circle r="9" fill="url(#glow)"/><circle r="1.6" fill="#fffacd"/>
  </g>
+ <path id="wings" d="M-10 -6Q-4 -6 -1 -1Q3 -6 10 -5Q4 -3 0 1.5L-2 1Q-4 -2 -10 -6Z"/>
+ <path id="body" d="M-5 1L-1 -.9Q.7 -2 3 -.2L1.3 .2Q-.2 2 -3 1L-5 2.3L-4 1.1Z"/>
+ <g id="reflection">
+  <ellipse rx="16" ry="8" fill="url(#glow)"/>
+  <path d="M-12 0Q-1 -.8 0 -7Q1 -.8 12 0Q1 .8 0 7Q-1 .8 -12 0" fill="#fffef1" stroke="#fff392" stroke-width=".7"/>
+ </g>
+ <path id="wave" d="M-13 0L-1 -1.25L14 0L2 1Z" fill="#fffddb"/>
  <g id="mushroom">
   <path d="M-3 1Q0 -6 -2 -14L1 -14Q4 -7 2 1" fill="#f2de99"/>
   <ellipse cy="-13" rx="10" ry="3.6" fill="#e1aa60"/>
@@ -155,6 +192,21 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <path fill="#95cda3" d="M0 103Q118 37 228 44Q335 98 406 62L431 62Q466 46 489 47Q539 35 567 55Q612 53 635 38Q744 -9 900 53V193H0Z"/>
  <path fill="url(#valley)" d="M0 0Q147 50 192 35T323 65Q345 58 387 79Q420 92 495 67T622 54Q690 66 803 0L900 0V190H0Z"/>
  <path fill="url(#valley)" d="M0 198L0 81q3 -12 7 0L7 75q5 -11 10 0L17 76q3 -9 7 0L24 78q4 -11 9 0L33 81q5 -2 10 0L43 82q4 -11 8 0L51 85q4 -2 9 0L60 92q4 -8 9 0L69 90q4 -12 9 0L78 83q5 -2 10 0L88 78q3 -4 6 0L94 81q5 -7 10 0L104 85q4 -4 8 0L112 85q4 -12 9 0L121 86q4 -8 8 0L129 78q3 -5 7 0L136 76q4 -5 8 0L144 75q3 -2 6 0L150 75q6 -11 12 0L162 77q5 -7 10 0L172 72q4 -9 9 0L181 68q6 -2 12 0L193 61q3 -8 7 0L200 61q3 -2 7 0L207 62q5 -12 10 0L217 66q5 -10 10 0L227 60q3 -2 6 0L233 67q4 -8 9 0L242 55q4 -9 9 0L251 57q6 -10 12 0L263 60q5 -8 10 0L273 64q4 -8 8 0L281 62q6 -4 12 0L293 62q3 -12 7 0L300 64q3 -4 7 0L307 67q4 -9 8 0L315 65q3 -7 7 0L322 74q6 -8 12 0L334 80q6 -7 12 0L346 84q3 -3 6 0L352 78q5 -8 10 0L362 77q5 -6 11 0L373 80q3 -3 6 0L379 79q6 -10 12 0L391 88q6 -7 12 0L403 92q4 -9 8 0L411 88q5 -9 11 0L422 79q3 -10 7 0L429 82q3 -2 7 0L436 81q6 -6 12 0L448 86q4 -4 8 0L456 81q5 -3 11 0L467 75q6 -3 12 0L479 69q4 -2 8 0L487 74q4 -8 9 0L496 76q4 -11 8 0L504 72q3 -9 6 0L510 70q3 -5 7 0L517 68q4 -5 9 0L526 64q6 -4 12 0L538 61q4 -11 9 0L547 58q5 -4 11 0L558 64q3 -7 6 0L564 62q3 -4 6 0L570 64q3 -10 7 0L577 57q4 -7 9 0L586 58q6 -10 12 0L598 55q3 -4 7 0L605 64q3 -6 7 0L612 64q3 -12 7 0L619 70q5 -2 11 0L630 72q6 -9 12 0L642 68q5 -12 10 0L652 70q4 -10 8 0L660 72q4 -5 8 0L668 78q3 -8 6 0L674 81q5 -3 11 0L685 84q4 -9 8 0L693 80q5 -4 11 0L704 76q5 -9 11 0L715 81q5 -8 11 0L726 83q4 -11 8 0L734 92q6 -6 12 0L746 83q3 -5 6 0L752 87q5 -6 11 0L763 79q5 -10 10 0L773 83q6 -7 12 0L785 80q6 -7 12 0L797 79q4 -2 8 0L805 77q5 -5 11 0L816 65q4 -2 8 0L824 70q3 -3 6 0L830 64q3 -10 6 0L836 72q4 -11 8 0L844 70q3 -5 6 0L850 66q5 -9 10 0L860 64q3 -12 6 0L866 58q3 -12 7 0L873 59q4 -3 9 0L882 56q3 -10 7 0L889 62q6 -6 12 0V202H0Z"/>
+ <!-- A loose flock passes behind the overhead leaves. -->
+ <g transform="translate(448 34)" fill="#164247">
+  <g class="flight" stroke="#164247" stroke-width=".55" stroke-linejoin="round">
+   <g transform="translate(-64 9) scale(.68)" opacity=".9">
+    <g class="bird" style="animation-delay:-1s"><use xlink:href="#wings" class="wings" style="animation-duration:1.2s;animation-delay:-.7s"/><use xlink:href="#body"/></g>
+   </g>
+   <g transform="translate(-43 -7) scale(.79)" opacity=".95">
+    <g class="bird" style="animation-delay:-2s"><use xlink:href="#wings" class="wings" style="animation-duration:1.38s;animation-delay:-.25s"/><use xlink:href="#body"/></g>
+   </g>
+   <g transform="translate(-26 10) scale(.85)">
+    <g class="bird" style="animation-duration:3.6s;animation-delay:-.4s"><use xlink:href="#wings" class="wings" style="animation-delay:-.93s"/><use xlink:href="#body"/></g>
+   </g>
+   <g class="bird"><use xlink:href="#wings" class="wings" style="animation-duration:1.8s"/><use xlink:href="#body"/></g>
+  </g>
+ </g>
  <path fill="url(#ridge)" d="M0 28Q180 5 249 59Q325 62 355 84Q370 78 404 98Q465 133 548 86L619 75L667 78Q816 16 900 57V203H0Z"/>
  <path fill="url(#ridge)" d="M0 198L0 82q4 -9 9 0L9 83q7 -11 14 0L23 87q8 -12 17 0L40 92q8 -7 16 0L56 100q5 -15 10 0L66 103q8 -15 16 0L82 102q7 -9 15 0L97 105q6 -3 12 0L109 96q6 -5 12 0L121 95q8 -17 17 0L138 95q5 -16 11 0L149 88q8 -2 16 0L165 83q6 -11 12 0L177 75q4 -3 9 0L186 75q4 -13 9 0L195 75q7 -18 15 0L210 70q7 -9 14 0L224 72q7 -14 15 0L239 78q5 -6 10 0L249 80q8 -3 16 0L265 82q6 -4 13 0L278 82q7 -12 15 0L293 76q6 -8 12 0L305 77q5 -12 10 0L315 77q7 -11 15 0L330 84q9 -17 18 0L348 87q5 -16 10 0L358 85q5 -18 10 0L368 91q9 -7 18 0L386 95q7 -4 14 0L400 98q7 -12 14 0L414 100q8 -9 17 0L431 97q8 -16 16 0L447 102q7 -3 14 0L461 102q6 -8 13 0L474 100q7 -18 14 0L488 91q7 -12 15 0L503 88q5 -9 10 0L513 82q7 -9 14 0L527 81q7 -6 15 0L542 72q6 -18 12 0L554 73q7 -14 15 0L569 69q6 -11 12 0L581 71q7 -7 15 0L596 72q6 -4 12 0L608 74q5 -11 10 0L618 80q6 -16 12 0L630 78q5 -15 10 0L640 80q5 -17 11 0L651 80q9 -10 18 0L669 90q5 -6 11 0L680 86q8 -6 16 0L696 86q7 -3 14 0L710 92q9 -8 18 0L728 88q7 -9 15 0L743 93q6 -10 12 0L755 98q7 -9 15 0L770 96q5 -9 10 0L780 102q7 -16 15 0L795 103q5 -5 10 0L805 99q5 -13 11 0L816 101q5 -14 11 0L827 98q9 -6 18 0L845 89q5 -15 11 0L856 82q4 -18 9 0L865 82q7 -18 14 0L879 75q8 -8 17 0L896 74q7 -3 15 0V202H0Z"/>
  <path d="M0 86H900V180H0Z" fill="url(#haze)"/>
@@ -172,6 +224,9 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <path stroke="#d6fada" stroke-width="1.7" fill="none" d="M610 84Q610 81 618 81Q630 79 635 80T646 81L649 84"/>
  <path fill="#4e8e73" d="M594 81Q603 73 612 85L610 91L605 94L604 108L598 96L585 92Z M644 87Q650 80 656 83L670 94L657 120L654 101L648 95Z"/>
  <path fill="#76ab7e" d="M590 82Q609 74 613 85L603 83L601 87Z M644 87Q650 79 663 83L654 85L652 92Z"/>
+ <g transform="translate(628 81)"><use xlink:href="#reflection" class="glint" style="animation-delay:-2.15s"/></g>
+ <g transform="translate(640 103) scale(.83)"><use xlink:href="#reflection" class="glint" style="animation-delay:-1.2s"/></g>
+ <g transform="translate(616 116) scale(.76)"><use xlink:href="#reflection" class="glint" style="animation-delay:-.15s"/></g>
  <ellipse cx="630" cy="131" rx="50" ry="17" fill="url(#pool)"/>
  <g fill="#e1ffe5">
   <path class="foam" d="M596 138Q600 126 612 130Q619 120 626 129Q638 114 646 128Q655 124 666 135L656 146H596Z"/>
@@ -182,6 +237,14 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <g class="mist" fill="url(#mistline)">
   <ellipse cx="400" cy="91" rx="172" ry="3"/><ellipse cx="381" cy="85" rx="72" ry="1.2"/>
   <ellipse cx="622" cy="136" rx="100" ry="6"/><ellipse cx="670" cy="129" rx="52" ry="1.7"/>
+ </g>
+ <g transform="translate(365 94)">
+  <g transform="translate(-18 -4) scale(.64)"><use xlink:href="#wave" class="ripple" style="animation-delay:-.48s"/></g>
+  <g transform="translate(7 1)"><use xlink:href="#wave" class="ripple" style="animation-delay:-1.4s"/></g>
+  <g transform="translate(34 -6) scale(.53)"><use xlink:href="#wave" class="ripple" style="animation-duration:1.8s"/></g>
+  <g transform="translate(-6 5) scale(.55)"><use xlink:href="#wave" class="ripple" style="animation-delay:-1s"/></g>
+  <g transform="translate(16 -3)"><use xlink:href="#reflection" class="glint" style="animation-duration:3.6s;animation-delay:-2.55s"/></g>
+  <g transform="translate(-14 2) scale(.65)"><use xlink:href="#reflection" class="glint" style="animation-delay:-.57s"/></g>
  </g>
  <path fill="#0c5954" d="M0 12C157 83 208 43 259 94Q289 108 322 112L340 147L449 180L600 149L666 152L684 95Q734 90 777 43L900 -10V193H0Z"/>
  <path fill="#13594e" d="M0 198L0 112q6 -5 12 0L12 116q5 -13 11 0L23 113q8 -10 17 0L40 122q5 -2 10 0L50 120q7 -10 15 0L65 118q6 -6 13 0L78 115q8 -9 16 0L94 112q8 -11 17 0L111 115q6 -13 13 0L124 110q4 -7 9 0L133 112q6 -7 12 0L145 115q8 -6 16 0L161 121q7 -5 15 0L176 121q9 -2 19 0L195 133q6 -5 13 0L208 135q6 -9 13 0L221 133q9 -16 19 0L240 138q7 -19 15 0L255 132q7 -13 14 0L269 134q6 -18 12 0L281 135q5 -15 11 0L292 141q9 -6 19 0L311 141q9 -6 19 0L330 152q4 -2 9 0L339 154q9 -2 18 0L357 163q8 -17 17 0L374 163q6 -16 13 0L387 158q9 -12 19 0L406 160q4 -8 9 0L415 158q6 -14 12 0L427 161q7 -17 14 0L441 161q6 -4 12 0L453 155q9 -12 19 0L472 156q7 -10 15 0L487 159q5 -2 10 0L497 162q4 -16 9 0L506 160q7 -18 14 0L520 159q5 -7 11 0L531 159q6 -11 12 0L543 160q8 -6 17 0L560 157q7 -4 14 0L574 146q7 -13 14 0L588 141q5 -7 11 0L599 140q7 -17 14 0L613 134q8 -19 16 0L629 135q5 -2 10 0L639 137q5 -3 11 0L650 133q8 -5 17 0L667 138q6 -3 12 0L679 135q8 -14 17 0L696 130q6 -3 12 0L708 133q8 -6 17 0L725 126q9 -19 18 0L743 119q6 -13 13 0L756 112q7 -15 15 0L771 109q7 -4 14 0L785 109q7 -13 15 0L800 114q7 -18 15 0L815 112q8 -12 17 0L832 119q9 -8 18 0L850 117q7 -17 14 0L864 122q8 -7 17 0L881 113q9 -9 19 0V202H0Z"/>
