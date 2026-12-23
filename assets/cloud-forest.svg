@@ -21,16 +21,18 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
   @keyframes float {0%,100%{opacity:.15;transform:translate(-3px,4px)}33%{opacity:1;transform:translate(7px,-4px)}70%{opacity:.58;transform:translate(10px,0)}}
   @keyframes lift {0%,22%,57%,100%{transform:rotate(0)} 32%,45%{transform:rotate(-7deg)}}
   @keyframes lick {
-    0%,35%,46%,100%{transform:skewX(14deg) scale(.45,0);opacity:0}
-    36%{transform:skewX(14deg) scale(.72,.22);opacity:1}
-    38%{transform:skewX(13deg) scale(.91,.76);opacity:1}
-    39.5%{transform:skewX(9deg) scale(.98,.96);opacity:1}
-    41%{transform:skewX(0deg) scale(1,1);opacity:1}
-    42.5%{transform:skewX(-12deg) scale(1,.91);opacity:1}
-    43.5%{transform:skewX(-19deg) scale(.96,.74);opacity:1}
-    45%{transform:skewX(-15deg) scale(.72,.25);opacity:1}
+    0%,35.5%,45%,100%{transform:skewX(-10deg) scale(.08,0);opacity:0}
+    35.8%{transform:skewX(-14deg) scale(.22,.06);opacity:1}
+    36.4%{transform:skewX(-16deg) scale(.45,.18);opacity:1}
+    38%{transform:skewX(-12deg) scale(.86,.72);opacity:1}
+    39.4%{transform:skewX(-7deg) scale(.97,.96);opacity:1}
+    40.5%{transform:skewX(-1deg) scale(1,1);opacity:1}
+    41.7%{transform:skewX(8deg) scale(1.02,.93);opacity:1}
+    42.7%{transform:skewX(15deg) scale(.98,.71);opacity:1}
+    44.2%{transform:skewX(5deg) scale(.48,.21);opacity:1}
+    44.7%{transform:skewX(-2deg) scale(.24,.075);opacity:1}
   }
-  @keyframes part-lips {0%,35%,46%,100%{transform:scaleY(0);opacity:0} 37%,44%{transform:scaleY(1);opacity:1}}
+  @keyframes part-lips {0%,35%,45.6%,100%{transform:scaleY(0);opacity:0} 36.7%,43.9%{transform:scaleY(1);opacity:1}}
   @keyframes scuttle {
     0%{transform:translate(-220px,12px) rotate(-5deg);opacity:0}
     10%{transform:translate(-163px,8px) rotate(-5deg);opacity:1}
@@ -164,7 +166,7 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <linearGradient id="back" x2=".08" y2="1"><stop stop-color="#f3fd79"/><stop offset=".18" stop-color="#bbeb43"/><stop offset=".55" stop-color="#79ce38"/><stop offset="1" stop-color="#18834b"/></linearGradient>
  <linearGradient id="tail-skin" x2=".21" y2="1"><stop stop-color="#d9f965"/><stop offset=".56" stop-color="#9ce342"/><stop offset=".84" stop-color="#80d637"/><stop offset="1" stop-color="#47a53c"/></linearGradient>
  <linearGradient id="throat" x2=".1" y2="1"><stop stop-color="#fff4a9"/><stop offset="1" stop-color="#b0c777"/></linearGradient>
- <linearGradient id="rose" x2=".6" y2="1"><stop stop-color="#ffb59f"/><stop offset=".55" stop-color="#fe8081"/><stop offset="1" stop-color="#cd425d"/></linearGradient>
+ <linearGradient id="rose" x2=".34" y2="1"><stop stop-color="#ffbea5"/><stop offset=".4" stop-color="#fc9290"/><stop offset=".85" stop-color="#e95f70"/><stop offset="1" stop-color="#aa394f"/></linearGradient>
  <linearGradient id="armor" x2=".1" y2="1"><stop stop-color="#e0e4cc"/><stop offset=".38" stop-color="#96b1bc"/><stop offset="1" stop-color="#47566c"/></linearGradient>
  <clipPath id="moss-trail"><path d="M511 126H735V165Q641 157 565 160Q546 156 540 161Q528 155 511 163Z"/></clipPath>
  <g id="carapace" stroke-linecap="round">
@@ -404,13 +406,13 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
    <circle cx="543" cy="103" r="11.3" fill="#0a2730"/><circle cx="546" cy="98.4" r="3.9" fill="#fffde4"/>
    <circle cx="537" cy="107.5" r="1.6" fill="#87ccb0"/>
   </g>
-  <!-- Align the tongue base with the mouth corner. Skew sweeps the tip while the base stays on the lip. -->
-  <g transform="translate(531.5 121.8) rotate(20)">
-   <path class="lip" opacity="0" d="M-5 0Q-2 -2.9 10 -.8Q.5 3.6 -5 0Z" fill="#753137"/>
+  <!-- The lip parts just forward of the eye. The tip curls back while the root stays on the mouth line. -->
+  <g transform="translate(547.5 125.3) rotate(4)">
+   <path class="lip" opacity="0" d="M-11 -.8Q-2 -2.8 12 -.8Q.5 4.6 -11 -.8Z" fill="#6c3136"/>
    <g class="tongue" opacity="0">
-    <path d="M-4.3 0C-4.9 -7 -8 -13 -6 -21C-4.2 -29 1 -34 6.4 -30.8C12 -27.7 8.8 -21 6 -16C3.2 -11 3.1 -5 5 0Q0 1.4 -4.3 0Z" fill="url(#rose)" stroke="#b53a4e" stroke-width="1"/>
-    <path d="M-2.4 -24Q.4 -30 4 -28.4" fill="none" stroke="#ffdbb9" stroke-width="2.1"/>
-    <path d="M1.8 -21Q-1.6 -14 .1 -6" fill="none" stroke="#e46170" stroke-width="1.25"/>
+    <path d="M-4 .3C-2.7 -7 -7.5 -12 -12.2 -18.1C-16.7 -23.8 -16.9 -29.4 -11.3 -30C-6.6 -30.5 -1.3 -25.5 1 -19.5C3.6 -13 5.1 -6.1 4.1 .1Q.7 1.5 -4 .3Z" fill="url(#rose)" stroke="#a83e50" stroke-width=".95"/>
+    <path d="M-12.2 -27.3Q-9.2 -28.6 -5.3 -24" fill="none" stroke="#ffe2cb" stroke-width="1.65"/>
+    <path d="M-9.4 -23.5Q.1 -13 .3 -5Q-1 -12.7 -9.4 -23.5" fill="#d45167"/>
    </g>
   </g>
  </g>
