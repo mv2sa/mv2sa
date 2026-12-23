@@ -20,7 +20,40 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
   @keyframes flower {from{transform:scale(0) rotate(-60deg)} 73%{transform:scale(1.15) rotate(5deg)} to{transform:scale(1)}}
   @keyframes float {0%,100%{opacity:.15;transform:translate(-3px,4px)}33%{opacity:1;transform:translate(7px,-4px)}70%{opacity:.58;transform:translate(10px,0)}}
   @keyframes lift {0%,22%,57%,100%{transform:rotate(0)} 32%,45%{transform:rotate(-7deg)}}
-  @keyframes wink {0%,28%,30%,85%,87%,100%{transform:scaleY(1)}29%,86%{transform:scaleY(.06)}}
+  @keyframes lick {
+    0%,35%,46%,100%{transform:rotate(24deg) scale(.02);opacity:0}
+    36%{transform:rotate(24deg) scale(.23);opacity:1}
+    39%{transform:rotate(13deg) scale(.88);opacity:1}
+    41%{transform:rotate(1deg) scale(1);opacity:1}
+    43%{transform:rotate(-12deg) scale(.9);opacity:1}
+    45%{transform:rotate(-21deg) scale(.31);opacity:1}
+  }
+  @keyframes part-lips {0%,35%,46%,100%{transform:scaleY(0)} 37%,44%{transform:scaleY(1)}}
+  @keyframes scuttle {
+    0%{transform:translate(-220px,12px) rotate(-5deg);opacity:0}
+    10%{transform:translate(-163px,8px) rotate(-5deg);opacity:1}
+    28%{transform:translate(-63px,1px) rotate(-2deg)}
+    44%{transform:translate(31px,-2px)}
+    63%{transform:translate(147px,-4px) rotate(-1deg)}
+    83%{transform:translate(252px,-5px) rotate(1deg)}
+    93%{transform:translate(308px,-3px) rotate(3deg);opacity:1}
+    100%{transform:translate(350px,-1px) rotate(4deg);opacity:0}
+  }
+  @keyframes ripple-body {0%,100%{transform:translateY(-1.4px)}50%{transform:translateY(1.4px)}}
+  @keyframes stride {0%,100%{transform:skewX(-26deg)}50%{transform:skewX(26deg)}}
+  @keyframes feel {0%,100%{transform:rotate(-12deg)}50%{transform:rotate(14deg)}}
+  @keyframes forage {
+    0%{transform:translate(716px,163px);opacity:0}
+    10%{transform:translate(685px,161px);opacity:1}
+    31%{transform:translate(634px,158px) rotate(4deg)}
+    36%{transform:translate(632px,158px) rotate(4deg)}
+    57%{transform:translate(581px,155px)}
+    68%{transform:translate(566px,155px)}
+    75%{transform:translate(564px,155px)}
+    89%{transform:translate(530px,159px) rotate(-6deg);opacity:1}
+    100%{transform:translate(501px,171px) rotate(-15deg);opacity:0}
+  }
+  @keyframes trundle {0%,100%{transform:translateY(0)}50%{transform:translateY(-.55px)}}
   @keyframes breathe {0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.048)}}
   @keyframes curl {0%,26%,72%,100%{transform:rotate(0)} 43%{transform:rotate(5deg)} 55%{transform:rotate(1deg)}}
   @keyframes step {0%,36%,66%,100%{transform:translate(0,0) rotate(0)} 43%{transform:translate(1px,-6px) rotate(-9deg)} 49%,55%{transform:translate(6px,-1px) rotate(-4deg)} 60%{transform:translate(5px,-5px) rotate(-2deg)}}
@@ -70,7 +103,14 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
   }
   @keyframes breeze {0%,100%{transform:skewX(-1.05deg)}42%{transform:skewX(1.4deg)}78%{transform:skewX(-.28deg)}}
   .head {transform-origin:495px 129px;animation:lift 9s ease-in-out infinite}
-  .eye {transform-origin:541px 104px;animation:wink 9s infinite}
+  .tongue {animation:lick 9s linear infinite}
+  .lip {animation:part-lips 9s ease-in-out infinite}
+  .centipede {animation:scuttle 18s linear -4s infinite}
+  .segment {animation:ripple-body 1.2s ease-in-out infinite}
+  .legs {animation:stride .3s ease-in-out infinite}
+  .feelers {animation:feel .9s ease-in-out infinite}
+  .isopod {animation:forage 18s linear infinite}
+  .shell {animation:trundle .45s ease-in-out infinite}
   .belly {transform-origin:445px 155px;animation:breathe 3.7s ease-in-out infinite}
   .tail {transform-origin:367px 146px;animation:curl 9s ease-in-out infinite}
   .paw {transform-origin:476px 130px;animation:step 9s ease-in-out infinite}
@@ -120,6 +160,24 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <linearGradient id="back" x2=".08" y2="1"><stop stop-color="#f3fd79"/><stop offset=".18" stop-color="#bbeb43"/><stop offset=".55" stop-color="#79ce38"/><stop offset="1" stop-color="#18834b"/></linearGradient>
  <linearGradient id="tail-skin" x2=".21" y2="1"><stop stop-color="#d9f965"/><stop offset=".56" stop-color="#9ce342"/><stop offset=".84" stop-color="#80d637"/><stop offset="1" stop-color="#47a53c"/></linearGradient>
  <linearGradient id="throat" x2=".1" y2="1"><stop stop-color="#fff4a9"/><stop offset="1" stop-color="#b0c777"/></linearGradient>
+ <linearGradient id="rose" x2=".6" y2="1"><stop stop-color="#ffb59f"/><stop offset=".55" stop-color="#fe8081"/><stop offset="1" stop-color="#cd425d"/></linearGradient>
+ <linearGradient id="armor" x2=".1" y2="1"><stop stop-color="#e0e4cc"/><stop offset=".38" stop-color="#96b1bc"/><stop offset="1" stop-color="#47566c"/></linearGradient>
+ <clipPath id="moss-trail"><path d="M511 126H735V165Q641 157 565 160Q546 156 540 161Q528 155 511 163Z"/></clipPath>
+ <g id="carapace" stroke-linecap="round">
+  <path d="M-12 0Q-10 -12 1 -11Q10 -10 13 -1Q6 1 -12 0Z" fill="url(#armor)" stroke="#263e48" stroke-width="1.3"/>
+  <path d="M-9 -1Q-9 -6 -5 -10M-6 -1Q-6 -7 -3 -10M-3 -1Q-3 -7 0 -11M0 -1Q0 -8 2 -10M3 -1Q4 -6 5 -9M6 -1L7 -7M9 -1L10 -4" fill="none" stroke="#405260" stroke-width=".9"/>
+  <path d="M-9 -5Q-1 -14 8 -6" fill="none" stroke="#f6edd3" stroke-width="1.3" stroke-dasharray="1.5 1.8"/>
+  <circle cx="-9" cy="-3" r="1.25" fill="#0a2430"/>
+  <circle cx="-9.35" cy="-3.35" r=".4" fill="#fff"/>
+ </g>
+ <path id="tiny-legs" d="M-8 -1l-1 2h-1M-2 -1l-1 2h-1M4 -1l-1 2h-1M9 -1l1 2h-1" fill="none" stroke="#edd2a1" stroke-width="1.25" stroke-linecap="round"/>
+ <path id="whiskers" d="M0 0Q-5 -7 -10 -3M0 0Q-4 -2 -7 1" fill="none" stroke="#263a41" stroke-width="1.15" stroke-linecap="round"/>
+ <g id="plate">
+  <ellipse rx="2.15" ry="3.1" fill="#923b28" stroke="#581f21" stroke-width=".6"/>
+  <path d="M-1.6 1Q-2 -3 .6 -2.5L1.4 .3Z" fill="#ff9839"/>
+  <circle cx="-.6" cy="-1.45" r=".81" fill="#ffe591"/>
+ </g>
+ <path id="joint" d="M0 -2L-1 -4L-3 -5M0 2L-1 4L-3 5" fill="none" stroke="#ffd482" stroke-linecap="round" stroke-width="1.25"/>
  <radialGradient id="iris" cx=".63" cy=".36" r=".65"><stop stop-color="#fff3b1"/><stop offset=".58" stop-color="#ffc448"/><stop offset="1" stop-color="#bf5328"/></radialGradient>
  <linearGradient id="leg" x2=".25" y2="1"><stop stop-color="#b0e639"/><stop offset="1" stop-color="#3caa44"/></linearGradient>
  <linearGradient id="mistline"><stop stop-color="#faefac" stop-opacity="0"/><stop offset=".5" stop-color="#f8f9c8" stop-opacity=".8"/><stop offset="1" stop-color="#f8f9c8" stop-opacity="0"/></linearGradient>
@@ -273,6 +331,31 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
  <path fill="url(#moss)" d="M-10 192C213 189 431 138 675 157Q815 178 910 135V152Q819 187 706 173C576 151 350 184 283 181C158 196 36 212 -10 215Z"/>
  <ellipse cx="187" cy="176" rx="5" ry="3" fill="#a7c644"/><ellipse cx="191" cy="170" rx="3" ry="4" fill="#b4d947"/><ellipse cx="195" cy="170" rx="6" ry="3" fill="#b4d947"/><ellipse cx="199" cy="175" rx="6" ry="5" fill="#a8be3f"/><ellipse cx="203" cy="170" rx="3" ry="2" fill="#b4d947"/><ellipse cx="207" cy="172" rx="6" ry="2" fill="#688f34"/><ellipse cx="211" cy="168" rx="7" ry="4" fill="#b4d947"/><ellipse cx="215" cy="170" rx="7" ry="2" fill="#688f34"/><ellipse cx="219" cy="167" rx="7" ry="2" fill="#a8be3f"/><ellipse cx="223" cy="172" rx="6" ry="2" fill="#a7c644"/><ellipse cx="227" cy="174" rx="4" ry="5" fill="#b4d947"/><ellipse cx="231" cy="172" rx="5" ry="2" fill="#b4d947"/><ellipse cx="235" cy="169" rx="8" ry="5" fill="#a7c644"/><ellipse cx="239" cy="171" rx="4" ry="2" fill="#b4d947"/><ellipse cx="243" cy="166" rx="2" ry="4" fill="#688f34"/><ellipse cx="247" cy="166" rx="5" ry="4" fill="#a8be3f"/><ellipse cx="251" cy="170" rx="5" ry="3" fill="#829f31"/><ellipse cx="255" cy="169" rx="8" ry="4" fill="#b4d947"/><ellipse cx="259" cy="168" rx="3" ry="2" fill="#a7c644"/><ellipse cx="263" cy="165" rx="4" ry="2" fill="#a7c644"/><ellipse cx="267" cy="170" rx="5" ry="5" fill="#a7c644"/><ellipse cx="271" cy="169" rx="6" ry="2" fill="#a7c644"/><ellipse cx="275" cy="168" rx="7" ry="3" fill="#829f31"/><ellipse cx="279" cy="169" rx="4" ry="4" fill="#829f31"/><ellipse cx="283" cy="163" rx="6" ry="2" fill="#a8be3f"/><ellipse cx="287" cy="166" rx="8" ry="3" fill="#829f31"/><ellipse cx="291" cy="168" rx="8" ry="3" fill="#a7c644"/><ellipse cx="295" cy="168" rx="6" ry="4" fill="#b4d947"/><ellipse cx="299" cy="167" rx="4" ry="4" fill="#829f31"/><ellipse cx="303" cy="165" rx="6" ry="4" fill="#a7c644"/><ellipse cx="307" cy="165" rx="6" ry="3" fill="#b4d947"/><ellipse cx="311" cy="162" rx="3" ry="4" fill="#a8be3f"/><ellipse cx="315" cy="166" rx="3" ry="3" fill="#a8be3f"/><ellipse cx="319" cy="164" rx="6" ry="5" fill="#a8be3f"/><ellipse cx="323" cy="164" rx="4" ry="2" fill="#a8be3f"/><ellipse cx="327" cy="162" rx="8" ry="4" fill="#829f31"/><ellipse cx="331" cy="166" rx="6" ry="5" fill="#688f34"/><ellipse cx="335" cy="159" rx="6" ry="2" fill="#b4d947"/><ellipse cx="339" cy="161" rx="7" ry="4" fill="#688f34"/><ellipse cx="343" cy="164" rx="2" ry="4" fill="#a7c644"/><ellipse cx="347" cy="158" rx="3" ry="5" fill="#b4d947"/><ellipse cx="351" cy="165" rx="6" ry="3" fill="#a7c644"/><ellipse cx="355" cy="157" rx="6" ry="4" fill="#a7c644"/><ellipse cx="359" cy="159" rx="6" ry="3" fill="#a7c644"/><ellipse cx="363" cy="164" rx="7" ry="2" fill="#a8be3f"/><ellipse cx="367" cy="164" rx="4" ry="3" fill="#829f31"/><ellipse cx="371" cy="159" rx="3" ry="5" fill="#a7c644"/><ellipse cx="375" cy="163" rx="8" ry="4" fill="#a8be3f"/><ellipse cx="379" cy="163" rx="2" ry="2" fill="#b4d947"/><ellipse cx="383" cy="161" rx="6" ry="3" fill="#a8be3f"/><ellipse cx="387" cy="162" rx="3" ry="3" fill="#b4d947"/><ellipse cx="391" cy="162" rx="2" ry="2" fill="#a8be3f"/><ellipse cx="395" cy="158" rx="7" ry="2" fill="#a7c644"/><ellipse cx="399" cy="162" rx="8" ry="5" fill="#a8be3f"/><ellipse cx="403" cy="157" rx="8" ry="3" fill="#829f31"/><ellipse cx="407" cy="156" rx="3" ry="2" fill="#829f31"/><ellipse cx="411" cy="158" rx="3" ry="4" fill="#a7c644"/><ellipse cx="415" cy="159" rx="6" ry="4" fill="#a8be3f"/><ellipse cx="419" cy="155" rx="4" ry="3" fill="#a7c644"/><ellipse cx="423" cy="161" rx="4" ry="5" fill="#829f31"/><ellipse cx="427" cy="159" rx="3" ry="4" fill="#829f31"/><ellipse cx="431" cy="154" rx="5" ry="5" fill="#a8be3f"/><ellipse cx="435" cy="153" rx="8" ry="3" fill="#829f31"/><ellipse cx="439" cy="160" rx="3" ry="3" fill="#a8be3f"/><ellipse cx="443" cy="160" rx="2" ry="3" fill="#a7c644"/><ellipse cx="447" cy="154" rx="6" ry="4" fill="#688f34"/><ellipse cx="451" cy="157" rx="8" ry="5" fill="#a7c644"/><ellipse cx="455" cy="156" rx="8" ry="4" fill="#a7c644"/><ellipse cx="459" cy="155" rx="8" ry="4" fill="#b4d947"/><ellipse cx="463" cy="156" rx="8" ry="5" fill="#a8be3f"/><ellipse cx="467" cy="157" rx="2" ry="2" fill="#b4d947"/><ellipse cx="471" cy="152" rx="4" ry="2" fill="#b4d947"/><ellipse cx="475" cy="153" rx="8" ry="4" fill="#b4d947"/><ellipse cx="479" cy="158" rx="8" ry="4" fill="#829f31"/><ellipse cx="483" cy="159" rx="8" ry="3" fill="#829f31"/><ellipse cx="487" cy="157" rx="2" ry="4" fill="#b4d947"/><ellipse cx="491" cy="151" rx="8" ry="5" fill="#688f34"/><ellipse cx="495" cy="158" rx="2" ry="3" fill="#a8be3f"/><ellipse cx="499" cy="155" rx="6" ry="2" fill="#688f34"/><ellipse cx="503" cy="156" rx="7" ry="4" fill="#688f34"/><ellipse cx="507" cy="156" rx="7" ry="3" fill="#a7c644"/><ellipse cx="511" cy="158" rx="2" ry="3" fill="#688f34"/><ellipse cx="515" cy="152" rx="6" ry="2" fill="#829f31"/><ellipse cx="519" cy="153" rx="2" ry="4" fill="#b4d947"/><ellipse cx="523" cy="152" rx="5" ry="5" fill="#a7c644"/><ellipse cx="527" cy="154" rx="4" ry="4" fill="#b4d947"/><ellipse cx="531" cy="155" rx="3" ry="3" fill="#829f31"/><ellipse cx="535" cy="150" rx="5" ry="5" fill="#829f31"/><ellipse cx="539" cy="153" rx="6" ry="5" fill="#b4d947"/><ellipse cx="543" cy="155" rx="4" ry="3" fill="#829f31"/><ellipse cx="547" cy="154" rx="4" ry="2" fill="#829f31"/><ellipse cx="551" cy="150" rx="3" ry="4" fill="#688f34"/><ellipse cx="555" cy="157" rx="7" ry="4" fill="#688f34"/><ellipse cx="559" cy="156" rx="3" ry="3" fill="#a7c644"/><ellipse cx="563" cy="155" rx="4" ry="3" fill="#b4d947"/><ellipse cx="567" cy="150" rx="5" ry="3" fill="#a8be3f"/><ellipse cx="571" cy="154" rx="7" ry="3" fill="#a7c644"/><ellipse cx="575" cy="150" rx="5" ry="3" fill="#829f31"/><ellipse cx="579" cy="156" rx="6" ry="2" fill="#a7c644"/><ellipse cx="583" cy="155" rx="4" ry="3" fill="#a8be3f"/><ellipse cx="587" cy="154" rx="7" ry="4" fill="#a7c644"/><ellipse cx="591" cy="155" rx="3" ry="2" fill="#829f31"/><ellipse cx="595" cy="156" rx="5" ry="3" fill="#a8be3f"/><ellipse cx="599" cy="155" rx="8" ry="4" fill="#a7c644"/><ellipse cx="603" cy="156" rx="3" ry="2" fill="#a7c644"/><ellipse cx="607" cy="152" rx="3" ry="5" fill="#829f31"/><ellipse cx="611" cy="150" rx="7" ry="3" fill="#a7c644"/><ellipse cx="615" cy="150" rx="7" ry="4" fill="#b4d947"/><ellipse cx="619" cy="149" rx="2" ry="2" fill="#829f31"/><ellipse cx="623" cy="156" rx="5" ry="4" fill="#688f34"/><ellipse cx="627" cy="157" rx="8" ry="2" fill="#829f31"/><ellipse cx="631" cy="155" rx="5" ry="3" fill="#b4d947"/><ellipse cx="635" cy="155" rx="4" ry="5" fill="#b4d947"/><ellipse cx="639" cy="150" rx="6" ry="2" fill="#829f31"/><ellipse cx="643" cy="152" rx="4" ry="2" fill="#829f31"/><ellipse cx="647" cy="154" rx="6" ry="2" fill="#b4d947"/><ellipse cx="651" cy="156" rx="7" ry="2" fill="#b4d947"/><ellipse cx="655" cy="153" rx="3" ry="2" fill="#688f34"/><ellipse cx="659" cy="157" rx="7" ry="3" fill="#829f31"/><ellipse cx="663" cy="156" rx="8" ry="5" fill="#a7c644"/><ellipse cx="667" cy="151" rx="2" ry="5" fill="#829f31"/><ellipse cx="671" cy="156" rx="4" ry="5" fill="#a8be3f"/><ellipse cx="675" cy="155" rx="3" ry="2" fill="#829f31"/><ellipse cx="679" cy="150" rx="4" ry="4" fill="#688f34"/><ellipse cx="683" cy="154" rx="6" ry="2" fill="#688f34"/><ellipse cx="687" cy="157" rx="4" ry="5" fill="#688f34"/><ellipse cx="691" cy="149" rx="6" ry="2" fill="#a7c644"/><ellipse cx="695" cy="156" rx="7" ry="4" fill="#b4d947"/><ellipse cx="699" cy="156" rx="5" ry="2" fill="#a7c644"/><ellipse cx="703" cy="156" rx="6" ry="4" fill="#829f31"/><ellipse cx="707" cy="156" rx="2" ry="3" fill="#a7c644"/><ellipse cx="711" cy="155" rx="5" ry="4" fill="#829f31"/><ellipse cx="715" cy="150" rx="2" ry="5" fill="#a7c644"/>
  <path d="M290 169Q437 144 626 157Q503 171 290 169" fill="#355629" opacity=".76"/>
+ <g transform="translate(390 183)"><g class="centipede"><ellipse cy="3" rx="29" ry="4" fill="#23191a" opacity=".55"/><g transform="translate(-22.4 0)"><g class="segment" style="animation-delay:-0.000s"><path d="M0 0Q-6 -4 -11 -2M0 0Q-5 4 -10 4" fill="none" stroke="#fba54a" stroke-width="1.3"/><g transform="scale(1 0.65)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.000s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-19.2 0)"><g class="segment" style="animation-delay:-0.065s"><g transform="scale(1 0.77)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.053s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-16.0 0)"><g class="segment" style="animation-delay:-0.130s"><g transform="scale(1 0.89)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.106s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-12.8 0)"><g class="segment" style="animation-delay:-0.195s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.159s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-9.6 0)"><g class="segment" style="animation-delay:-0.260s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.212s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-6.4 0)"><g class="segment" style="animation-delay:-0.325s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.265s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(-3.2 0)"><g class="segment" style="animation-delay:-0.390s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.318s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(0.0 0)"><g class="segment" style="animation-delay:-0.455s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.371s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(3.2 0)"><g class="segment" style="animation-delay:-0.520s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.424s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(6.4 0)"><g class="segment" style="animation-delay:-0.585s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.477s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(9.6 0)"><g class="segment" style="animation-delay:-0.650s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.530s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(12.8 0)"><g class="segment" style="animation-delay:-0.715s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.583s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(16.0 0)"><g class="segment" style="animation-delay:-0.780s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.636s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(19.2 0)"><g class="segment" style="animation-delay:-0.845s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.689s"/><use xlink:href="#plate"/></g></g></g><g transform="translate(22.4 0)"><g class="segment" style="animation-delay:-0.910s"><g transform="scale(1 1.00)"><use xlink:href="#joint" class="legs" style="animation-delay:-0.742s"/><use xlink:href="#plate"/></g><g transform="translate(3 0)">
+              <path class="feelers" d="M1 0Q7 -9 13 -6M1 0Q8 1 11 -2" fill="none" stroke="#ffc578" stroke-width="1.1" stroke-linecap="round"/>
+              <ellipse rx="3.4" ry="3.5" fill="#e95731" stroke="#5b271e" stroke-width=".8"/>
+              <circle cx="1.4" cy="-.7" r="1.1" fill="#23191a"/>
+             </g></g></g></g></g><g clip-path="url(#moss-trail)"><g class="isopod" transform="translate(573 155)" style="animation-delay:-9s">
+          <g transform="scale(1)">
+           <ellipse rx="13" ry="2.2" cy="1" fill="#1b3729" opacity=".5"/>
+           <use class="legs" xlink:href="#tiny-legs"/>
+           <g transform="translate(3)"><use class="legs" xlink:href="#tiny-legs" style="animation-delay:-.15s"/></g>
+           <g class="shell">
+            <g transform="translate(-10 -3)"><use xlink:href="#whiskers" class="feelers"/></g>
+            <use xlink:href="#carapace"/>
+           </g>
+          </g>
+         </g><g class="isopod" transform="translate(632 158)" style="animation-delay:-2s">
+          <g transform="scale(0.78)">
+           <ellipse rx="13" ry="2.2" cy="1" fill="#1b3729" opacity=".5"/>
+           <use class="legs" xlink:href="#tiny-legs"/>
+           <g transform="translate(3)"><use class="legs" xlink:href="#tiny-legs" style="animation-delay:-.15s"/></g>
+           <g class="shell">
+            <g transform="translate(-10 -3)"><use xlink:href="#whiskers" class="feelers"/></g>
+            <use xlink:href="#carapace"/>
+           </g>
+          </g>
+         </g></g>
  <g stroke-linejoin="round" stroke-linecap="round">
  <!-- Limbs on the far side -->
  <path fill="#488a37" d="M411 141Q390 113 369 133L350 154L332 157L329 163L357 162L379 147L406 153ZM458 135Q482 122 526 151L551 152L549 157L518 157L485 148Z"/>
@@ -316,6 +399,15 @@ text {font-family: 'Segoe UI',Arial,sans-serif; font-variant-numeric:tabular-num
    <circle cx="541" cy="104" r="15.4" stroke="#2b593a" stroke-width="2.2" fill="url(#iris)"/>
    <circle cx="543" cy="103" r="11.3" fill="#0a2730"/><circle cx="546" cy="98.4" r="3.9" fill="#fffde4"/>
    <circle cx="537" cy="107.5" r="1.6" fill="#87ccb0"/>
+  </g>
+  <!-- This day gecko cleans its eye with its tongue. Keep the eye open throughout. -->
+  <g transform="translate(566 124)">
+   <ellipse class="lip" rx="10" ry="2.4" fill="#753137" transform="scale(1 0)"/>
+   <g class="tongue" opacity="0">
+    <path d="M6 0C4 -9 -9 -13 -14 -23C-18 -32 -25 -36 -30 -31C-36 -25 -29 -18 -22 -13C-15 -9 -13 0 -5 1Q1 2 6 0Z" fill="url(#rose)" stroke="#b53a4e" stroke-width="1.1"/>
+    <path d="M-28 -28Q-25 -32 -20 -26" fill="none" stroke="#ffdbb9" stroke-width="2.3"/>
+    <path d="M-22 -21Q-14 -11 -5 -6" fill="none" stroke="#e46170" stroke-width="1.3"/>
+   </g>
   </g>
  </g>
  <!-- Near legs, with splayed toe pads -->
