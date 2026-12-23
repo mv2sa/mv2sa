@@ -4,6 +4,7 @@ I’m a software engineering manager at [LinkedIn](https://www.linkedin.com/in/m
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cloud-forest.png">
+  <source media="(max-width: 767px), (pointer: coarse) and (max-width: 1023px)" srcset="assets/cloud-forest-mobile.svg">
   <img src="assets/cloud-forest.svg" width="100%" alt="Two centipedes cross a mossy log beneath a gecko, with a tree snail, blue butterfly and ladybird nearby. Ferns show weekly GitHub contributions from September 30 to December 22, 2026: 194, 231, 284, 142, 139, 95, 181, 71, 115, 162, 248 and 336. Amber dragonflies seen in profile perch on the last nine ferns, marking weeks with at least one upstream PR merged.">
 </picture>
 
