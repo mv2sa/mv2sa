@@ -4,7 +4,7 @@ I’m a software engineering manager at [LinkedIn](https://www.linkedin.com/in/m
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cloud-forest.png">
-  <img src="assets/cloud-forest.svg" width="100%" alt="A gecko in a cloud forest. Ferns show weekly GitHub contributions from September 30 to December 22, 2026: 194, 231, 284, 142, 139, 95, 181, 71, 115, 162, 248 and 336. Flowers mark the last nine weeks, each with at least one upstream PR merged.">
+  <img src="assets/cloud-forest.svg" width="100%" alt="Two centipedes cross a mossy log beneath a gecko, with a tree snail, blue butterfly and ladybird nearby. Ferns show weekly GitHub contributions from September 30 to December 22, 2026: 194, 231, 284, 142, 139, 95, 181, 71, 115, 162, 248 and 336. Amber dragonflies seen in profile perch on the last nine ferns, marking weeks with at least one upstream PR merged.">
 </picture>
 
 From June 22 to December 22, 2026, four open-source projects merged [53 of my pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amv2sa+is%3Apublic+-user%3Amv2sa+merged%3A2026-06-22..2026-12-22&type=pullrequests).
