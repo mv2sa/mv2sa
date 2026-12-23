@@ -30,9 +30,45 @@ The Arcadia demo pairs sample enclosure data with real Cloud Forest photography.
 
 </details>
 
-**[Agent Toolkit](https://github.com/mv2sa/agent-toolkit)** packages my OpenCode setup and the benchmarks I use to decide which workflows to keep. One question I tested on Gaia: does code review need a team of specialist agents?
+## Field notes from [Agent Toolkit](https://github.com/mv2sa/agent-toolkit)
 
-In [my experiment](https://github.com/mv2sa/agent-toolkit/blob/main/benchmarks/reports/gaia-persona-review-eval/report.md), a single reviewer with a checklist and a multi-agent strategy each passed **60 of 60 review trials**. The checklist cost **$0.09 per pass** versus **$0.32** for the multi-agent strategy. I adopted the [checklist for Gaia](https://github.com/mv2sa/gaia-terrarium-tracker/blob/master/docs/agent/review-planning-guide.md).
+I benchmark my OpenCode setup to decide which tools and workflows to keep.
+
+<details open>
+<summary><strong>01 · Can an agent repair a stained-glass SVG?</strong></summary>
+
+![Original mosaic and illustrative reconstruction. Without the vector skill, 1 of 4 repairs passed; with it, 4 of 4 passed.](assets/field-notes/mosaic.png)
+
+Two models tried twice each per setup. [The challenge](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/tasks/creative/c5-vector-mosaic-cloisonne/instruction.md): fix overlapping tiles and broken curves while preserving the emblem. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/vector-v2-overlap-orphan-eval/report.md)
+
+</details>
+
+<details>
+<summary><strong>02 · Can a checklist beat a team of reviewers?</strong></summary>
+
+![Gaia review cost per pass: $0.320 for the multi-agent strategy and $0.092 for one reviewer with a checklist.](assets/field-notes/review-cost.png)
+
+Both strategies passed **60/60** Gaia review trials. A single reviewer with a [checklist](https://github.com/mv2sa/gaia-terrarium-tracker/blob/master/docs/agent/review-planning-guide.md) cost **71% less per pass**. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/gaia-persona-review-eval/report.md)
+
+</details>
+
+<details>
+<summary><strong>03 · Does Context7 beat web search?</strong></summary>
+
+![Documentation trials passed: 4/12 offline, 11/12 with Context7 and web access, 12/12 with web access alone.](assets/field-notes/context7.png)
+
+Across three API tasks and two models, web access alone won by one trial. Context7 [added 437 startup tokens](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/stage0-docs-mcp-overhead/report.md) in Code Mode. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/stage1-docs-mcp-eval/report.md)
+
+</details>
+
+<details>
+<summary><strong>04 · Is it worth delegating to a math agent?</strong></summary>
+
+![Cost per passing Lean task: $0.120 directly, $0.125 with the scientist alone and $0.212 when delegated to the scientist.](assets/field-notes/math-agent.png)
+
+All three approaches passed **8/8** Lean trials. Running `@scientist` directly cost nearly the same as the baseline. Delegating to it cost **77% more** than the baseline. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/round4-lean-beam-mcp/report.md)
+
+</details>
 
 ## Contributing to OpenChamber
 
