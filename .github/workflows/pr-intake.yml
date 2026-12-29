@@ -1,0 +1,28 @@
+name: Maintainer PR provenance
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review, converted_to_draft, edited, closed]
+
+permissions: {}
+
+jobs:
+  provenance:
+    uses: mv2sa/.github/.github/workflows/pr-intake.yml@a4ac250605c95b0cd95e9b7f6a2a682a0f4e46e5
+    with:
+      pr-number: ${{ github.event.pull_request.number }}
+      provenance-only: true
+      enable-provenance-gate: true
+      provenance-enforcement: advisory
+      provenance-scope: maintainers
+      enable-review-gate: false
+      require-issue: false
+      block-on-missing-issue: false
+    # GitHub checks the permission ceiling even for the skipped intake job.
+    # Prepare and provenance narrow their tokens to reads and commit status updates.
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+      statuses: write
