@@ -62,7 +62,7 @@ Across three API tasks and two models, web access alone won by one trial. Contex
 
 ![Cost per passing Lean task: $0.120 directly, $0.125 with the scientist alone and $0.212 when delegated to the scientist.](assets/field-notes/math-agent.png)
 
-All three approaches passed **8/8** Lean trials. Running `@scientist` directly cost nearly the same as the baseline. Delegating to it cost **77% more** than the baseline. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/round4-lean-beam-mcp/report.md)
+All three approaches passed **8/8** Lean trials. Running `@scientist` directly cost nearly the same as the baseline. Delegating to it cost **77% more** than the baseline. [Read the study →](https://mv2sa.github.io/agent-toolkit/studies/lean-delegation/)
 
 </details>
 
@@ -71,7 +71,7 @@ All three approaches passed **8/8** Lean trials. Running `@scientist` directly c
 
 ![Original mosaic and illustrative reconstruction. Without the vector skill, 1 of 4 repairs passed; with it, 4 of 4 passed.](assets/field-notes/mosaic.png)
 
-Two models tried twice each per setup. [The challenge](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/tasks/creative/c5-vector-mosaic-cloisonne/instruction.md): fix overlapping tiles and broken curves while preserving the emblem. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/vector-v2-overlap-orphan-eval/report.md)
+Two models tried twice each per setup. [The challenge](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/tasks/creative/c5-vector-mosaic-cloisonne/instruction.md): fix overlapping tiles and broken curves while preserving the emblem. [Read the study →](https://mv2sa.github.io/agent-toolkit/studies/stained-glass-svg/)
 
 </details>
 
