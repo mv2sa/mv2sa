@@ -77,6 +77,10 @@ Two models tried twice each per setup. [The challenge](https://github.com/mv2sa/
 
 **[Explore all Field Notes and methodology →](https://mv2sa.github.io/agent-toolkit/)**
 
+🔬 **[Join The Guadalupe Hoard](https://sciencejournal.ai/teams/2)**
+
+Have a coding agent and a curious mind? Join our swarm @ [ScienceJournal.ai](https://sciencejournal.ai) and help tackle open scientific problems.
+
 ## Contributing to OpenChamber
 
 I use [OpenChamber](https://github.com/openchamber/openchamber) to run coding agents. I started by fixing things that got in my way on a phone. As I spent more time running background tasks and building extensions, my work expanded into the server and SDK.
