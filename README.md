@@ -18,6 +18,8 @@ From June 26 to December 26, 2026, four open-source projects merged [68 of my pu
 
 Gaia doubles as my engineering playground, where I experiment with coding agents on software I use for my own terrarium.
 
+Building Gaia also means knowing when to simplify. In [Project Ecdysis](https://github.com/mv2sa/gaia-terrarium-tracker/blob/master/docs/projects/project-ecdysis.md), I retired low-value automation and reduced the main JavaScript bundle by 43%.
+
 [Watch Cloud Forest grow](https://github.com/mv2sa/gaia-terrarium-tracker#cloud-forest-timelapse) · [Backend architecture](https://github.com/mv2sa/gaia-terrarium-tracker/blob/master/docs/backend-architecture.md)
 
 <br clear="right">
@@ -35,10 +37,37 @@ The Arcadia demo pairs sample enclosure data with real Cloud Forest photography.
 
 ## Field notes from [Agent Toolkit](https://github.com/mv2sa/agent-toolkit)
 
-I benchmark my OpenCode setup to decide which tools and workflows to keep.
+I benchmark my OpenCode setup to understand what improves quality, what adds unnecessary complexity, and what’s worth paying for.
 
 <details open>
-<summary><strong>01 · Can an agent repair a stained-glass SVG?</strong></summary>
+<summary><strong>01 · Can a checklist beat a team of AI reviewers?</strong></summary>
+
+![Gaia review cost per pass: $0.320 for the multi-agent strategy and $0.092 for one reviewer with a checklist.](assets/field-notes/review-cost.png)
+
+Both strategies passed **60/60** Gaia review-stage trials. A single reviewer with a [checklist](https://github.com/mv2sa/gaia-terrarium-tracker/blob/master/docs/agent/review-planning-guide.md) cost **71% less per passing review**. [Read the study →](https://mv2sa.github.io/agent-toolkit/studies/review-checklist/)
+
+</details>
+
+<details>
+<summary><strong>02 · Does Context7 beat web search?</strong></summary>
+
+![Documentation trials passed: 4/12 offline, 11/12 with Context7 and web access, 12/12 with web access alone.](assets/field-notes/context7.png)
+
+Across three API tasks and two models, web access alone won by one trial. Context7 [added 437 startup tokens](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/stage0-docs-mcp-overhead/report.md) in Code Mode. [Read the study →](https://mv2sa.github.io/agent-toolkit/studies/docs-access/)
+
+</details>
+
+<details>
+<summary><strong>03 · Is it worth delegating to a math agent?</strong></summary>
+
+![Cost per passing Lean task: $0.120 directly, $0.125 with the scientist alone and $0.212 when delegated to the scientist.](assets/field-notes/math-agent.png)
+
+All three approaches passed **8/8** Lean trials. Running `@scientist` directly cost nearly the same as the baseline. Delegating to it cost **77% more** than the baseline. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/round4-lean-beam-mcp/report.md)
+
+</details>
+
+<details>
+<summary><strong>04 · Can an agent repair a stained-glass SVG?</strong></summary>
 
 ![Original mosaic and illustrative reconstruction. Without the vector skill, 1 of 4 repairs passed; with it, 4 of 4 passed.](assets/field-notes/mosaic.png)
 
@@ -46,32 +75,7 @@ Two models tried twice each per setup. [The challenge](https://github.com/mv2sa/
 
 </details>
 
-<details>
-<summary><strong>02 · Can a checklist beat a team of reviewers?</strong></summary>
-
-![Gaia review cost per pass: $0.320 for the multi-agent strategy and $0.092 for one reviewer with a checklist.](assets/field-notes/review-cost.png)
-
-Both strategies passed **60/60** Gaia review trials. A single reviewer with a [checklist](https://github.com/mv2sa/gaia-terrarium-tracker/blob/master/docs/agent/review-planning-guide.md) cost **71% less per pass**. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/gaia-persona-review-eval/report.md)
-
-</details>
-
-<details>
-<summary><strong>03 · Does Context7 beat web search?</strong></summary>
-
-![Documentation trials passed: 4/12 offline, 11/12 with Context7 and web access, 12/12 with web access alone.](assets/field-notes/context7.png)
-
-Across three API tasks and two models, web access alone won by one trial. Context7 [added 437 startup tokens](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/stage0-docs-mcp-overhead/report.md) in Code Mode. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/stage1-docs-mcp-eval/report.md)
-
-</details>
-
-<details>
-<summary><strong>04 · Is it worth delegating to a math agent?</strong></summary>
-
-![Cost per passing Lean task: $0.120 directly, $0.125 with the scientist alone and $0.212 when delegated to the scientist.](assets/field-notes/math-agent.png)
-
-All three approaches passed **8/8** Lean trials. Running `@scientist` directly cost nearly the same as the baseline. Delegating to it cost **77% more** than the baseline. [Results](https://github.com/mv2sa/agent-toolkit/blob/dfaea0eb4be89e14986139b81877f321cd699b4b/benchmarks/reports/round4-lean-beam-mcp/report.md)
-
-</details>
+**[Explore all Field Notes and methodology →](https://mv2sa.github.io/agent-toolkit/)**
 
 ## Contributing to OpenChamber
 
@@ -101,11 +105,11 @@ I use [OpenChamber](https://github.com/openchamber/openchamber) to run coding ag
 
 **OMOS Queues** · Copying a queue and reviewing the diff
 
-![Queue editor previewing changes](https://raw.githubusercontent.com/mv2sa/omos-queues/main/docs/screenshots/copy-and-review.gif)
+![Queue editor previewing changes](https://raw.githubusercontent.com/mv2sa/omos-queues/b2dea4bdbca9ca86d448114587ea7af7f7d1c1b8/docs/screenshots/copy-and-review.gif)
 
 **Toolkit Companion** · Native settings in OpenChamber
 
-![Toolkit path and daily alert controls](https://raw.githubusercontent.com/mv2sa/agent-toolkit-companion/main/docs/screenshots/native-settings-desktop.png)
+![Toolkit path and daily alert controls](https://raw.githubusercontent.com/mv2sa/agent-toolkit-companion/efc60d12c3d2237136d5740ad6a3789cb567d1b7/docs/screenshots/native-settings-desktop.png)
 
 **Codex reset forecast** · Usage estimates on mobile
 
